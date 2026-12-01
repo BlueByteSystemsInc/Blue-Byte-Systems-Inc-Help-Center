@@ -14,7 +14,7 @@ For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidwo
 *Applies to the **PDM Task** — build 20261130. Built for manual deployment; an updated public download is not yet published.*
 
 - Before native PDF export or Microsoft Print to PDF, the task loads missing drawing-view models, resolves lightweight views, and forces a rebuild of each selected sheet.
-- If a referenced model cannot be resolved or a sheet cannot be rebuilt, that PDF output fails with a descriptive error instead of continuing. The task restores the original active sheet after preparation.
+- If a referenced model cannot be resolved or a sheet cannot be rebuilt, the task logs a warning and continues creating the PDF. Preparation warnings do not fail the task; actual PDF export or printing errors still report failure. The task restores the original active sheet after preparation.
 - Preparation uses the existing local references and PDM version-selection settings; it does not independently request newer vault versions.
 
 [Drawing PDF preparation](pdmpublisher-options/use-microsoft-print-to-pdf.md#drawing-preparation-before-pdf-output)

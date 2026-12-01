@@ -24,6 +24,6 @@ In **PDM task build 20261130 and later**, preparation runs automatically for bot
 3. Verify that each model reference is loaded, then force a rebuild and redraw of the sheet.
 4. Restore the original active sheet before creating the PDF.
 
-The activity log reports reference resolution and completion. If a reference cannot load or a rebuild fails, the PDF output is marked as failed with the affected sheet and, for an unresolved view, the view and reference name. Check that the task host has the required local reference files and that the drawing references are valid before retrying.
+The activity log reports reference resolution and completion. If a reference cannot load or a rebuild fails, the task logs a warning with the affected sheet and reference details, then continues preparing the remaining views and sheets and creating the PDF. Preparation warnings do not fail the task. Review the PDF because unresolved references or rebuild problems can leave stale drawing content. Actual PDF export or printing errors still report failure.
 
 This preparation does not change which vault versions are selected by **Work with latest version** or **Get latest revision only**, and does not save the rebuilt source drawing. Rebuilding cannot repair an invalid property link or supply a missing property value. The change applies to the PDM task, not the SOLIDWORKS add-in.
