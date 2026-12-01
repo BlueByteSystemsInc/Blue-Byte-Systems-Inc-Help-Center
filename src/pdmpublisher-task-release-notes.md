@@ -9,6 +9,16 @@ ms.topic: reference
 
 For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidworks-release-notes.md).
 
+## 2026.11.31
+
+*Applies to the **PDM Task** — build 20261131. Built for manual deployment; an updated public download is not yet published.*
+
+- Drawing reference-loading and rebuild problems are logged as warnings. The task continues preparing the remaining views and sheets, then attempts PDF output.
+- These preparation warnings do not fail the task. Actual PDF export or printing failures still report errors.
+- Applies to both native PDF export and Microsoft Print to PDF. Review the PDF when warnings occur, because unresolved references or rebuild problems can leave stale content.
+
+[Drawing PDF preparation](pdmpublisher-options/use-microsoft-print-to-pdf.md#drawing-preparation-before-pdf-output)
+
 ## 2026.11.30
 
 *Applies to the **PDM Task** — build 20261130. Built for manual deployment; an updated public download is not yet published.*

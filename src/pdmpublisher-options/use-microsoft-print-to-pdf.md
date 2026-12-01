@@ -17,7 +17,7 @@ For monochrome drawing output, enable [Black-and-white PDF](black-and-white-pdf.
 
 ## Drawing preparation before PDF output
 
-In **PDM task build 20261130 and later**, preparation runs automatically for both native PDF export and Microsoft Print to PDF. There is no additional checkbox.
+In **PDM task build 20261131 and later**, preparation runs automatically for both native PDF export and Microsoft Print to PDF. There is no additional checkbox.
 
 1. Activate each sheet selected by [Sheets to Export](sheets-to-export.md).
 2. Resolve lightweight drawing views and load referenced models that are not already loaded.
