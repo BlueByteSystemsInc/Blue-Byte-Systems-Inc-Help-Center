@@ -1,7 +1,7 @@
 ---
 title: Use Microsoft Print To PDF to Save PDFs | PDMPublisher Options
 description: Use Microsoft Print to PDF for PDF creation.
-ms.date: 08/09/2026
+ms.date: 12/01/2026
 ms.topic: reference
 ---
 
@@ -14,3 +14,16 @@ Uses the Windows **Microsoft Print to PDF** printer path when creating PDFs.
 Use this only when the normal PDF export path does not match your environment or output requirements.
 
 For monochrome drawing output, enable [Black-and-white PDF](black-and-white-pdf.md) under **Publish → PDF output** (task build 20261129 and later). This option also works with native PDF export.
+
+## Drawing preparation before PDF output
+
+In **PDM task build 20261130 and later**, preparation runs automatically for both native PDF export and Microsoft Print to PDF. There is no additional checkbox.
+
+1. Activate each sheet selected by [Sheets to Export](sheets-to-export.md).
+2. Resolve lightweight drawing views and load referenced models that are not already loaded.
+3. Verify that each model reference is loaded, then force a rebuild and redraw of the sheet.
+4. Restore the original active sheet before creating the PDF.
+
+The activity log reports reference resolution and completion. If a reference cannot load or a rebuild fails, the PDF output is marked as failed with the affected sheet and, for an unresolved view, the view and reference name. Check that the task host has the required local reference files and that the drawing references are valid before retrying.
+
+This preparation does not change which vault versions are selected by **Work with latest version** or **Get latest revision only**, and does not save the rebuilt source drawing. Rebuilding cannot repair an invalid property link or supply a missing property value. The change applies to the PDM task, not the SOLIDWORKS add-in.

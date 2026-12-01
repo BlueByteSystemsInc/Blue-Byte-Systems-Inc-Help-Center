@@ -43,3 +43,6 @@ Configure measurement and property export in [eDrawings Export Settings](edrawin
 For a part or assembly, PDF output uses its associated drawing. The task first looks for a drawing with the same filename in the same folder; [Use PDM Search to Locate Drawings](use-pdm-search-to-locate-drawings.md) enables a wider vault search.
 
 For a task launched on a drawing, choose its outputs under **File Formats**. Choose outputs for its referenced model separately under [Referenced model formats](../options.md#export-referenced-models-from-drawings).
+
+
+In PDM task build **20261130 and later**, drawing references are resolved and selected sheets rebuilt before either PDF method. See [Drawing preparation before PDF output](use-microsoft-print-to-pdf.md#drawing-preparation-before-pdf-output).

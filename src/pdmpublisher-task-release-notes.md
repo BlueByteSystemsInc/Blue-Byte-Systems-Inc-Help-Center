@@ -1,13 +1,23 @@
 ---
 title: PDM Task Release Notes | PDMPublisher
 description: Release history for the PDMPublisher PDM Task.
-ms.date: 11/18/2026
+ms.date: 12/01/2026
 ms.topic: reference
 ---
 
 # PDM Task Release Notes
 
 For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidworks-release-notes.md).
+
+## 2026.11.30
+
+*Applies to the **PDM Task** — build 20261130. Built for manual deployment; an updated public download is not yet published.*
+
+- Before native PDF export or Microsoft Print to PDF, the task loads missing drawing-view models, resolves lightweight views, and forces a rebuild of each selected sheet.
+- If a referenced model cannot be resolved or a sheet cannot be rebuilt, that PDF output fails with a descriptive error instead of continuing. The task restores the original active sheet after preparation.
+- Preparation uses the existing local references and PDM version-selection settings; it does not independently request newer vault versions.
+
+[Drawing PDF preparation](pdmpublisher-options/use-microsoft-print-to-pdf.md#drawing-preparation-before-pdf-output)
 
 ## 2026.11.29
 
