@@ -9,6 +9,17 @@ ms.topic: reference
 
 For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidworks-release-notes.md).
 
+## 2026.11.33
+
+*Applies to the **PDM Task** — build 20261133. Built for manual deployment; a public CEX download for this build has not yet been published.*
+
+- Changed new published-output creation from `IEdmFolder5.AddFile` to `IEdmFolder8.AddFile2`, passing the evaluated destination filename explicitly.
+- Logs the returned file ID and status code, including hexadecimal status, when the API returns. Exceptions continue through the existing error-reporting and retry flow.
+- Treats a positive returned file ID as a successful add, including when PDM returns a duplicate-name warning. A missing or invalid file ID is not reported as success.
+- Preserves build 20261132's first-failure diagnostics, existing retry behavior, and SOLIDWORKS recovery behavior.
+
+This API change is not a confirmed fix for file-sharing errors: PDM can still report that the source or destination is exclusively open. Review the returned status and the file-lock and permission diagnostics when an add fails.
+
 ## 2026.11.32
 
 *Applies to the **PDM Task** (build 20261132). [Download the CEX for manual deployment](https://docs.bluebyte.biz/downloads/PDMPublisher.cex).*
