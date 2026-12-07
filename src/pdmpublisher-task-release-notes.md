@@ -11,7 +11,7 @@ For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidwo
 
 ## 2026.11.31
 
-*Applies to the **PDM Task** — build 20261131. Built for manual deployment; an updated public download is not yet published.*
+*Applies to the **PDM Task** (build 20261131). [Download the CEX for manual deployment](https://docs.bluebyte.biz/downloads/PDMPublisher.cex).*
 
 - Drawing reference-loading and rebuild problems are logged as warnings. The task continues preparing the remaining views and sheets, then attempts PDF output.
 - These preparation warnings do not fail the task. Actual PDF export or printing failures still report errors.
