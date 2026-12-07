@@ -1,13 +1,25 @@
 ---
 title: PDM Task Release Notes | PDMPublisher
 description: Release history for the PDMPublisher PDM Task.
-ms.date: 12/01/2026
+ms.date: 12/07/2026
 ms.topic: reference
 ---
 
 # PDM Task Release Notes
 
 For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidworks-release-notes.md).
+
+## 2026.11.32
+
+*Applies to the **PDM Task** — build 20261132. Built for manual deployment; a public CEX download for this build has not yet been published.*
+
+Added diagnostics on the **first failed attempt to add each output file to PDM**:
+
+- **Paths and accounts:** logs the source and destination paths, the Windows account running the task, and the logged-in PDM user.
+- **File locks:** checks the source and destination with Windows Restart Manager and logs detected application names, process IDs, and process owners where available. No detected process is not proof that the file is unlocked.
+- **Permissions:** checks the PDM user's Add file permission on the destination folder, including inherited group rights. Tests Windows write access using a uniquely named temporary file and removes it afterward; any cleanup failure is logged with the probe path.
+
+Unavailable or blocked checks report **Could not verify** with the reason instead of assuming access is allowed or the file is unlocked. Diagnostics run once per failed output to avoid repeating them on every retry. Existing retry, SOLIDWORKS recovery, and final failure behavior are unchanged; these checks do not introduce process termination or change permissions.
 
 ## 2026.11.31
 
