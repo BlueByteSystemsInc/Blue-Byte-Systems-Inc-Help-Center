@@ -1,13 +1,24 @@
 ---
 title: PDM Task Release Notes | PDMPublisher
 description: Release history for the PDMPublisher PDM Task.
-ms.date: 12/07/2026
+ms.date: 12/08/2026
 ms.topic: reference
 ---
 
 # PDM Task Release Notes
 
 For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidworks-release-notes.md).
+
+## 2026.11.34
+
+*Applies to the **PDM Task** (build 20261134). The updated CEX download is not yet published.*
+
+- Updating an existing exported file checks out only that file, without checking out its references.
+- Skips the open-file precheck during checkout. Files that cannot be updated still report an error.
+- Added **Restart PDM** and **Ignore** when task settings cannot load a required component.
+- Added **Send email** to prepare a support email with the error details attached as a text file.
+
+[Task settings recovery](pdmpublisher-task-updater.md#when-task-settings-cannot-open) · [Updating existing exports](pdmpublisher.md#updating-existing-exported-files)
 
 ## 2026.11.33
 

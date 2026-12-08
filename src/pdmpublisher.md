@@ -38,6 +38,14 @@ Drawing files can be exported as `dxf`. To create manufacturing-ready flat patte
 
 The `html` format requires eDrawings Professional. See [File Formats](pdmpublisher-options/file-formats.md) for format names, source-file behavior, screenshots, and version-specific notes.
 
+## Updating existing exported files
+
+Starting with task build **20261134**, updating an existing PDF, STEP or other exported file checks out only that output file. Its references are not checked out by this operation. The task replaces the output and attempts to check it back in.
+
+The checkout skips the open-file precheck. If a file lock, permissions issue or another error prevents the update, the task still reports the failure.
+
+Getting local copies of source documents and references is a separate operation controlled by the task's version settings.
+
 ## Input files
 PDMPublisher can process individual SOLIDWORKS part files (`.sldprt`), drawing files (`.slddrw`), and assemblies (`.sldasm`) along with all their references. This ensures that all necessary components are correctly handled during processing, whether you're converting a single file or an entire assembly structure.  
 
