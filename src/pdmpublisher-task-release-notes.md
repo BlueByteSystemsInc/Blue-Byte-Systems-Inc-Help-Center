@@ -11,7 +11,7 @@ For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidwo
 
 ## 2026.11.36
 
-*Applies to the **PDM Task** (build 20261136). The updated CEX download is not yet published.*
+*Applies to the **PDM Task** (build 20261136). [Download the CEX for manual deployment](https://docs.bluebyte.biz/downloads/PDMPublisher.cex?release=20261136).*
 
 - Fixed a file-lock issue that could prevent check-in after variable mapping.
 - Improved cleanup after reading variables and evaluating conditions, including when an error occurs.
