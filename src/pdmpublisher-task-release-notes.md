@@ -9,6 +9,14 @@ ms.topic: reference
 
 For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidworks-release-notes.md).
 
+## 2026.11.35
+
+*Applies to the **PDM Task** (build 20261135). The updated CEX download is not yet published.*
+
+- Changed the component-loading error title to **PDMPublisher could not load**.
+- Extended the recovery dialog to component-loading errors in File Explorer commands as well as PDM Administration.
+- Updated the support email to describe the error in either application.
+
 ## 2026.11.34
 
 *Applies to the **PDM Task** (build 20261134). The updated CEX download is not yet published.*
@@ -18,7 +26,7 @@ For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidwo
 - Added **Restart PDM** and **Ignore** when task settings cannot load a required component.
 - Added **Send email** to prepare a support email with the error details attached as a text file.
 
-[Task settings recovery](pdmpublisher-task-updater.md#when-task-settings-cannot-open) · [Updating existing exports](pdmpublisher.md#updating-existing-exported-files)
+[Updating existing exports](pdmpublisher.md#updating-existing-exported-files)
 
 ## 2026.11.33
 
