@@ -27,3 +27,5 @@ Search ignores capitalization and matches anywhere in the name. Click a result o
 - **⚙** identifies a built-in property, such as Source File Name or Source Revision Number.
 
 For example, map **Source Revision Number** to **Revision** to copy the source revision to the exported file. Use the red **×** on a row to remove that mapping.
+
+Task build **20261136** fixes a file-lock issue after variable mapping. The task finishes saving mapped values and closes its access to the file before attempting check-in. No additional setting is needed.

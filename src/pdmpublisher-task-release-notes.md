@@ -9,6 +9,14 @@ ms.topic: reference
 
 For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidworks-release-notes.md).
 
+## 2026.11.36
+
+*Applies to the **PDM Task** (build 20261136). The updated CEX download is not yet published.*
+
+- Fixed a file-lock issue that could prevent check-in after variable mapping.
+- Improved cleanup after reading variables and evaluating conditions, including when an error occurs.
+- Disabled automatic opening of PDFs after native PDF and 3D PDF export.
+
 ## 2026.11.35
 
 *Applies to the **PDM Task** (build 20261135). The updated CEX download is not yet published.*
