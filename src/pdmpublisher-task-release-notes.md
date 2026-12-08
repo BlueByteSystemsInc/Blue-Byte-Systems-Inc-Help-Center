@@ -19,7 +19,7 @@ For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidwo
 
 ## 2026.11.34
 
-*Applies to the **PDM Task** (build 20261134). The updated CEX download is not yet published.*
+*Applies to the **PDM Task** (build 20261134). [Download the CEX for manual deployment](https://docs.bluebyte.biz/downloads/PDMPublisher.cex?release=20261134).*
 
 - Updating an existing exported file checks out only that file, without checking out its references.
 - Skips the open-file precheck during checkout. Files that cannot be updated still report an error.
