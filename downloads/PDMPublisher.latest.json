@@ -1,10 +1,10 @@
 {
   "product": "PDMPublisher",
-  "version": "20261136",
-  "sourceFile": "PDMPublisherV20261136.cex",
+  "version": "20261137",
+  "sourceFile": "PDMPublisherV20261137.cex",
   "fileName": "PDMPublisher.cex",
-  "sizeBytes": 28064835,
-  "sha256": "ee839593a1e5ce51242b850f898f32e41d704c396c3cac9c0107f320226ff39e",
-  "publishedUtc": "2026-12-08T23:12:28.9938115Z",
+  "sizeBytes": 28073539,
+  "sha256": "4fc9154f92773164f65f0910b49cf1d2b4232e9e0637296e8afa7b301154f4d3",
+  "publishedUtc": "2026-12-13T00:58:07.7787723Z",
   "url": "https://docs.bluebyte.biz/downloads/PDMPublisher.cex"
 }
