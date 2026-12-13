@@ -11,7 +11,7 @@ For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidwo
 
 ## 2026.11.37
 
-*Applies to the **PDM Task** (build 20261137). The updated CEX download is not yet published.*
+*Applies to the **PDM Task** (build 20261137). [Download the CEX for manual deployment](https://docs.bluebyte.biz/downloads/PDMPublisher.cex?release=20261137).*
 
 - Successfully retried outputs now show **Saved after recovery**, without counting the earlier attempts as errors.
 - The report shows a **Recovered** count. Outputs that still fail after retries remain failures.
