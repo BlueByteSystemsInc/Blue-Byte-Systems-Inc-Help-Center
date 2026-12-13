@@ -1,13 +1,23 @@
 ---
 title: PDM Task Release Notes | PDMPublisher
 description: Release history for the PDMPublisher PDM Task.
-ms.date: 12/08/2026
+ms.date: 12/12/2026
 ms.topic: reference
 ---
 
 # PDM Task Release Notes
 
 For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidworks-release-notes.md).
+
+## 2026.11.37
+
+*Applies to the **PDM Task** (build 20261137). The updated CEX download is not yet published.*
+
+- Successfully retried outputs now show **Saved after recovery**, without counting the earlier attempts as errors.
+- The report shows a **Recovered** count. Outputs that still fail after retries remain failures.
+- Retry and restart details remain in the task log for troubleshooting.
+
+[Understanding the task report](pdmpublisher_task_details.md#recovered-retries)
 
 ## 2026.11.36
 
