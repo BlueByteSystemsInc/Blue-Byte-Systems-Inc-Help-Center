@@ -53,7 +53,7 @@ Reveja estas configurações antes de salvar uma nova tarefa:
 | Pedir ao usuário para selecionar a configuração na inicialização | Pede ao utilizador a configuração quando a tarefa começar. | [Abrir](pdmpublisher-options/ask-user-to-select-configuration-on-startup.md) |
 | Pedir ao utilizador para indicar os ficheiros no lançamento da tarefa | Pede ao usuário para escolher arquivos, referências e formatos no lançamento. | [Abrir](pdmpublisher-options/ask-user-to-specify-files-on-task-launch.md) |
 | Arquivar todos os documentos exportados (.zip) | Cria um pacote ZIP contendo os arquivos exportados. | [Abrir](pdmpublisher-options/archive-all-exported-documents.md) |
-| Exportar peças de chapa de metal para 1:1 padrão plano DXF | Exporta padrões planos de metal folha como 1:1 DXF arquivos. | [Abrir](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) |
+| Exportar peças de chapa metálica em DXF ou DWG | Escolha a planificação, uma face, contornos ou vistas. | [Abrir](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) |
 | Dividir os Corpos | Salva partes de vários corpos como arquivos de corpo separados. | [Abrir](pdmpublisher-options/split-bodies.md) |
 | Usar Microsoft Print To PDF para salvar PDFs | Utiliza o caminho de impressora PDF do Windows para a criação PDF. | [Abrir](pdmpublisher-options/use-microsoft-print-to-pdf.md) |
 

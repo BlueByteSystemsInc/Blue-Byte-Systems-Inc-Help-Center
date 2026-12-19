@@ -28,3 +28,5 @@ In the PDM task, [Characters (FileName)](../pdmpublisherspecialvariable.md#chara
 If the exported file already exists in PDM, the PDM task overwrites the file by creating a new version. The SOLIDWORKS add-in does the same when publishing through a selected vault context and the user has the required permissions.
 
 When PDMPublisher adds or checks in the exported file, the check-in comment identifies that the file was added or checked in by PDMPublisher.
+
+When replacing an existing export, the task checks out only the output file. It leaves the references alone and reports any lock or permission issue that prevents the update.

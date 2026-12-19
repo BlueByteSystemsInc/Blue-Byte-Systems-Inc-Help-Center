@@ -26,3 +26,5 @@ Utilisez les supports **File Number** pour extraire les 3, 4, 5 ou 6 premiers ch
 Si le fichier exporté existe déjà dans PDM, la tâche PDM écrase le fichier en créant une nouvelle version. L'complément SOLIDWORKS fait la même chose lors de la publication dans un contexte du coffre-fort sélectionné et l'utilisateur a les autorisations requises.
 
 Lorsque PDMPublisher ajoute ou vérifie le fichier exporté, le commentaire d'enregistrement indique que le fichier a été ajouté ou vérifié par PDMPublisher.
+
+Pour remplacer un fichier exporté, la tâche extrait uniquement ce fichier. Elle laisse les références intactes et signale tout problème de verrouillage ou de droits qui empêche la mise à jour.

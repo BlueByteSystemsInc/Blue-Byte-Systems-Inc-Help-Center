@@ -148,7 +148,7 @@
         - name: Manufacturing Outputs
           expanded: true
           items:
-          - name: Sheet Metal Flat Pattern DXF
+          - name: Sheet Metal Export Settings
             href: pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
           - name: Split Bodies
             href: pdmpublisher-options/split-bodies.md
@@ -221,6 +221,8 @@
         href: licensespdmpublisher.md
       - name: Theme Settings
         href: pdmpublisher-theme-settings.md
+      - name: Publish Inventor Files
+        href: pdmpublisher-inventor.md
       - name: Update the PDM task
         href: pdmpublisher-task-updater.md
       - name: Setting up your first task
@@ -317,7 +319,7 @@
         - name: Manufacturing Outputs
           expanded: true
           items:
-          - name: Sheet Metal Flat Pattern DXF
+          - name: Sheet Metal Export Settings
             href: pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
           - name: Split Bodies
             href: pdmpublisher-options/split-bodies.md

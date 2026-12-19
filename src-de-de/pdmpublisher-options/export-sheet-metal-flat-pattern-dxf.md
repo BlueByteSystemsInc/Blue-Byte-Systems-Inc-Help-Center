@@ -1,91 +1,74 @@
 ---
-title: "Export von Blechteilen nach 1:1 Flat Pattern DXF | PDMPublisher Optionen"
-description: "Exportieren Sie flache Blechmuster als 1:1 DXF-Dateien."
-ms.date: 10/09/2026
+title: Einstellungen für den Blechexport | PDMPublisher
+description: Blechteile als DXF oder DWG exportieren
+ms.date: 12/19/2026
 ms.topic: reference
 ---
 
-# Export von Blechteilen nach 1:1 Flat Pattern DXF
+# Einstellungen für den Blechexport
 
-![Export Blech flache Muster Einstellung in PDMPublisher für SOLIDWORKS](https://pdmpublisher.com/help/images/pdmpublisher/solidworks/ui-preview/Settings/Settings_Publish_Checkbox7_Export_sheet_metal_parts_to_1_1_flat_pattern_DXF_Light_100.png)
-Exportiert Blechteile als 1:1 flache DXF-Dateien.
+Öffnen Sie die Aufgabe in der PDM Administration und wählen Sie Publish. Aktivieren Sie unter Specialized exports die Option Export sheet metal parts to DXF or DWG und öffnen Sie Sheet Metal Settings. Wählen Sie oben rechts DXF oder DWG.
 
-> [!NOTE]
-> Diese Einstellung und der Dialog Flat Pattern Settings werden von **PDM task** und **SOLIDWORKS add-in** geteilt.
+Wählen Sie DXF, um nur Außenkonturen oder nur Innenkonturen zu exportieren oder eine Achse zu spiegeln. DWG exportiert alle Konturen ohne Spiegelung. Falls SOLIDWORKS einen Fehler beim DWG Export meldet, versuchen Sie es mit DXF.
 
-![Aktuelles Blechflachmustereinstellungsdialog](https://pdmpublisher.com/help/images/pdmpublisher/solidworks/ui-preview/Publish/Publish_Sheet_metal_Default_Light_100.png)
-<a id="sheet-metal-flat-pattern-settings"></a>
-## Flache Blechmustereinstellungen
+## Abwicklung
 
-Wählen Sie **Flat Pattern Settings** neben der Hauptoption, um zu steuern, welche Entitäten PDMPublisher in die DXF schreibt.
+![Ausgewählte Geometrie und Biegelinien](/images/pdmpublisher/screenshots/task-metal-flat.png)
 
-| Option | Was es tut |
-| --- | --- |
-| **Export flat-pattern geometry** | Exportiert das abgeflachte Außenprofil, interne Ausschnitte und andere sichtbare flache Ränder. Dies ist der normale Ausgangspunkt für eine Fertigung DXF und wird standardmäßig ausgewählt. |
-| **Include hidden edges** | Fügt Kanten hinzu, die im flachen Muster verborgen sind. Lassen Sie dies für die meisten Laser-, Plasma- oder Waterjet-Workflows frei, es sei denn, der nachgelagerte Prozess benötigt speziell versteckte Geometrie. |
-| **Export bend lines** | Fügt die Biegelinien aus dem flachen SOLIDWORKS-Muster hinzu, so dass die Fertigung erkennen kann, wo Biegungen auftreten. |
-| **Include sketches** | Enthält sichtbare Skizzeneinheiten aus dem Blechteil im exportierten DXF. Verwenden Sie dies für Herstellungsmarken oder andere Skizzengeometrie, die das Profil begleiten müssen. |
-| **Merge coplanar faces** | Verschmelzen benachbarter Flächen, die auf derselben Ebene liegen, wodurch unnötige Linien zwischen diesen koplanaren Regionen entfernt werden. |
-| **Export library features** | Enthält Geometrie, die von den SOLIDWORKS-Bibliotheksfunktionen erstellt wurde. |
-| **Export forming tools** | Einschließlich Geometrien, die Formwerkzeugmerkmale wie Lamellen, Lanzen, Ebbosse oder ähnliche geformte Merkmale darstellen. Das genaue Ergebnis hängt auch von den SOLIDWORKS Blechdokumenteinstellungen des Teils ab. |
-| **Export bounding box** | Fügt die rechteckige Begrenzungsbox um das flache Muster hinzu. Dies kann nützlich sein, um die Bestandsgröße oder das Nesting zu schätzen. |
-| **Only export the inner diameter of countersink holes (Hole feature)** | Für Senken, die mit dem SOLIDWORKS Hole Wizard erstellt wurden, wird der Durchmesser des inneren Lochs exportiert und die größere Senkkontur weggelassen. Dies kann zu einer saubereren Schneidgeometrie führen, wenn die Senke in einem späteren Vorgang erstellt wird. |
-| **Export each sheet-metal body to a separate DXF** | Erstellt für ein Mehrkörper-Blechteil eine separate Flachmuster-DXF-Datei pro Blechkörper. Lassen Sie diese Option deaktiviert, wenn das Teil nur eine DXF-Datei erzeugen soll. |
-| **Append `-FlatPattern` to the flat pattern DXF file name** | Fügt `-FlatPattern` vor `.dxf` hinzu. Aktivieren Sie es, wenn eine Zeichnung und das zugehörige Blechteil beide in DXF exportieren können, wodurch verhindert wird, dass eine Ausgabe die andere überschreibt. |
+Wählen Sie Flat pattern für die Abwicklung. Im Beispiel enthält Flat pattern geometry den Umriss und die Ausschnitte. Bend lines zeigt die Biegelinien. Deaktivieren Sie diese Option für reine Schnittkonturen.
 
-> [!IMPORTANT]
-> Um im SOLIDWORKS-Add-in oder in der PDM-Task jeden Blechkörper als separate DXF-Datei zu exportieren, aktivieren Sie die Hauptoption für den Flachmusterexport und **Export each sheet-metal body to a separate DXF** unter **Flat Pattern Settings**. [Split Bodies](split-bodies.md) ist nicht erforderlich und steuert nicht die DXF-Ausgabe von Blech-Flachmustern.
+Hidden edges ergänzt verdeckte Kanten und Sketches die Skizzen. Merge coplanar faces entfernt Grenzen zwischen angrenzenden Flächen in derselben Ebene. Library features und Forming tools übernehmen Bibliotheksfeatures und Formwerkzeuge. Bounding box zeigt ein Rechteck für den Materialbedarf.
 
-> [!TIP]
-> Für eine typische Herstellung DXF beginnen Sie mit **Export flat-pattern geometry** und **Export bend lines**. Fügen Sie Skizzen, Formwerkzeuge oder die Begrenzungsbox nur hinzu, wenn Ihr Herstellungsprozess diese Entitäten verbraucht.
+Bei unterstützten Senkbohrungen aus dem Bohrungsassistenten übernimmt das erste Kontrollkästchen unter der Linie nur den kleineren Durchmesser. Das zweite ergänzt den Dateinamen um `-FlatPattern`, um Namenskonflikte mit Zeichnungen zu vermeiden.
 
-<a id="model-views-to-export"></a>
-## Modellansichten zum Exportieren
+Single file fasst die Körper zusammen. Separate file for each body erstellt eine Datei je Körper. Verwenden Sie diese Option bei mehreren Abwicklungen für Face oder Loops.
 
-Im unteren Bereich des Dialogs können Sie SOLIDWORKS Modellansichten in DXF exportieren. Die vordefinierten Optionen sind:
+## Fläche
 
-| Ansicht | Abgebildete Richtung |
-| --- | --- |
-| `*Front` | Vorderansicht |
-| `*Back` | Rückansicht |
-| `*Top` | Draufsicht |
-| `*Bottom` | Unteransicht |
-| `*Left` | linke Ansicht |
-| `*Right` | Rechtsansicht |
-| `*Isometric` | Isometrische Ansicht |
+![Benannte Fläche mit leerem Namensfeld](/images/pdmpublisher/screenshots/task-metal-face.png)
 
-Wählen Sie das Kontrollkästchen neben jeder Ansicht, die Sie exportieren möchten.
+Face exportiert eine ebene Fläche mit Ausschnitten. Flat pattern fixed face verwendet die beim Abwickeln feststehende Fläche. Largest planar face erfordert eine eindeutig größte ebene Fläche. Bei Gleichstand wählen Sie die feststehende Fläche oder Named face.
 
-> [!IMPORTANT]
-> Durch die Auswahl einer oder mehrerer Modellansichten wird der Export von einem flachen Blechmusterexport in einen SOLIDWORKS-Annotationsansichtsexport geändert. Wenn Ihr Ziel ein herstellungsbereites ungefaltetes Profil ist, lassen Sie alle Modellansichten gelöscht und verwenden Sie die oben genannten Einstellungen für flache Muster.
+Tragen Sie im gezeigten Feld Face name den in SOLIDWORKS vergebenen Namen ein, etwa `LASER_FACE`. Ist die Auswahl nicht eindeutig, überspringt die Aufgabe diesen Export und nennt Datei und Konfiguration.
 
-<a id="add-a-custom-view"></a>
-### Hinzufügen einer benutzerdefinierten Ansicht
+## Konturen
 
-Sie können auch eine benannte Ansicht exportieren, die im SOLIDWORKS-Teil gespeichert ist:
+![Feststehende Fläche mit zwei Bohrungen und einem Langloch](/images/pdmpublisher/screenshots/task-metal-loops.png)
 
-1. Geben Sie den genauen SOLIDWORKS-Ansichtsnamen im Textfeld ein.
-2. Aktivieren Sie das Kontrollkästchen neben dem Textfeld, wenn die neue Ansicht sofort aktiviert werden soll.
-3. Wählen Sie **+**, um die Ansicht zur Liste hinzuzufügen.
-4. Um eine benutzerdefinierte Ansicht zu entfernen, geben Sie deren Namen ein und wählen Sie **-**.
+Wählen Sie Loops und dieselbe Regel zur Flächenauswahl. Outer loop only exportiert nur den Außenumriss, Inner loops only nur die beiden Bohrungen und das Langloch. Beide Optionen erfordern DXF. All loops umfasst den Umriss und alle drei Ausschnitte als DXF oder DWG.
 
-Benutzerdefinierte Ansichtsnamen müssen mit den im SOLIDWORKS-Modell gespeicherten Namen übereinstimmen. Die Standardansichten verwenden ihre SOLIDWORKS API-Namen, einschließlich des führenden `*`.
+## Modellansichten
 
-<a id="recommended-configurations"></a>
-## Empfohlene Konfiguration
+![Standardansichten und Eingabe einer gespeicherten Ansicht](/images/pdmpublisher/screenshots/task-metal-views.png)
 
-| Ziel | empfohlene Auswahl |
-| --- | --- |
-| Grundschneidprofil | **Export flat-pattern geometry** |
-| Schneiden und Biegen | **Export flat-pattern geometry** und **Export bend lines** |
-| Herstellungszeichen enthalten | **Include sketches** hinzufügen |
-| Gebildete Merkmale | **Export forming tools** hinzufügen |
-| Erforderliche Bestandsgröße | **Export bounding box** hinzufügen |
-| Mehrkörper-Blechteil exportieren | **Export each sheet-metal body to a separate DXF** aktivieren |
-| Vermeiden Sie eine Zeichnung DXF Dateiname Kollision | **Append `-FlatPattern` to the flat pattern DXF file name** aktivieren |
-| Exportieren einer projizierten Modellansicht anstelle des entfalteten Musters | Wählen Sie den erforderlichen Eintrag unter **Model views to export** |
+Wählen Sie unter Model views mindestens eine Ansicht der aktiven Konfiguration. Geben Sie für eine gespeicherte Ansicht den Namen unter Custom view name ein und klicken Sie auf Add view. Diese Ansicht muss in jedem Teil vorhanden sein.
 
-> [!NOTE]
-> Das DXF-Dateiformat muss nicht separat für diese Funktion mit flachen Mustern ausgewählt werden.
+Also export a flat pattern for each body ergänzt die Abwicklungen. Single file fasst Ansichten zusammen. Separate file for each view erstellt je Ansicht eine Datei mit dem Ansichtsnamen.
 
-Die ersten acht Geometriesteuerungen und die Bounding-Box-Steuerung entsprechen den SOLIDWORKS-Blech-DXF-Exportoptionen. Weitere technische Hintergrundinformationen finden Sie unter [SOLIDWORKS `IExportToDWG2` API-Dokumentation](https://help.solidworks.com/2026/English/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartDoc~IExportToDWG2.html).
+## Erweiterte Einstellungen
+
+![Ausgegraute Optionen bei deaktivierter Überschreibung](/images/pdmpublisher/screenshots/task-metal-advanced.png)
+
+Öffnen Sie Advanced settings. Lassen Sie Override SOLIDWORKS export preferences deaktiviert, um die Einstellungen des Aufgabenrechners zu verwenden. Aktivieren Sie die Option, um die ausgegrauten Felder zu bearbeiten.
+
+Wählen Sie passend zur Zielsoftware R2018, R2013, R2010 oder R2007. Behalten Sie die Modellausrichtung bei oder spiegeln Sie X oder Y für DXF. Wählen Sie AutoCAD STANDARD oder TrueType für die Schrift und AutoCAD oder SOLIDWORKS für die Linienstile.
+
+Aktivieren Sie Use a custom mapping file und wählen Sie mit Browse eine Datei für die Zuordnung zu Layern aus. Der Aufgabenrechner muss die Datei lesen können.
+
+Merge nearby endpoints verbindet Endpunkte innerhalb einer positiven Toleranz in Millimetern. Splines erhält Kurven, Polylines erzeugt gerade Segmente.
+
+### Eigene Zuordnungsdatei
+
+Aktivieren Sie Override SOLIDWORKS export preferences und Use a custom mapping file. Mit Browse wählen Sie einen festen Pfad. Der Pfeil im Feld bietet dieselben Platzhalter wie Export Location und Filename.
+
+![Stammordner des Tresors mit dem Pfad zu Laser.map](/images/pdmpublisher/screenshots/task-metal-mapping.png)
+
+Wählen Sie Vault root folder und geben Sie dahinter `\Standards\Laser.map` ein. Die Aufgabe speichert folgende Vorlage.
+
+`(VaultRootFolder)\Standards\Laser.map`
+
+Die Aufgabe ermittelt den Pfad für jede Konfiguration auf dem Aufgabenrechner. Beim lokalen Stammordner `C:\Projects` ergibt sich `C:\Projects\Standards\Laser.map`. Prüfen Sie bei einem Fehler den angezeigten Pfad und die Leserechte des Aufgabenkontos.
+
+OK übernimmt Ihre Auswahl, Cancel verwirft sie und Reset defaults stellt die Vorgaben wieder her. Speichern Sie anschließend die Aufgabe.
+
+In PDMPublisher für SOLIDWORKS verwenden Sie Flat Pattern Settings für die Ausgabe der Abwicklung als DXF.

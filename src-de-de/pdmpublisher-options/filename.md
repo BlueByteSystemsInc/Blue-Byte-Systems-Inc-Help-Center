@@ -26,3 +26,5 @@ Verwenden Sie die Platzhalter **File Number**, um die ersten 3, 4, 5 oder 6 Ziff
 Wenn die exportierte Datei bereits in PDM vorhanden ist, überschreibt die PDM-Task die Datei durch Erstellen einer neuen Version. Das SOLIDWORKS-Add-in macht dasselbe, wenn es über einen ausgewählten Vault-Kontext veröffentlicht wird und der Benutzer über die erforderlichen Berechtigungen verfügt.
 
 Wenn PDMPublisher die exportierte Datei hinzufügt oder überprüft, wird im Check-in-Kommentar festgestellt, dass die Datei von PDMPublisher hinzugefügt oder überprüft wurde.
+
+Beim Ersetzen einer vorhandenen Ausgabe checkt die Aufgabe nur die Ausgabedatei aus. Referenzen bleiben unverändert. Die Aufgabe meldet blockierte Dateien oder fehlende Berechtigungen.

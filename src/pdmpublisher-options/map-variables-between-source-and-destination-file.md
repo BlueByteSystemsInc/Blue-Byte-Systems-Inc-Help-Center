@@ -7,7 +7,7 @@ ms.topic: reference
 
 # Map Variables Between Source and Destination File
 
-Enable variable mapping on the PDM task's **Publish** tab to copy metadata to generated files. The searchable controls below are available in task build **20261129** and later. Screenshots use sample variables; your list comes from your vault.
+Enable variable mapping on the PDM task's Publish tab to copy metadata to generated files. Search for variables by name. The screenshots show examples. Your list comes from your vault.
 
 ![Variable mapping with source and destination dropdowns and a green Add Mapping button](/images/pdmpublisher/screenshots/task-variable-mapping.png)
 
@@ -28,4 +28,4 @@ Search ignores capitalization and matches anywhere in the name. Click a result o
 
 For example, map **Source Revision Number** to **Revision** to copy the source revision to the exported file. Use the red **×** on a row to remove that mapping.
 
-Task build **20261136** fixes a file-lock issue after variable mapping. The task finishes saving mapped values and closes its access to the file before attempting check-in. No additional setting is needed.
+The task saves the mapped values and releases the file before checking it back into PDM. No additional setting is needed.

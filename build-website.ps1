@@ -1,4 +1,4 @@
-param()
+﻿param()
 
 $ErrorActionPreference = "Stop"
 Set-StrictMode -Version Latest
@@ -98,9 +98,12 @@ if (-not (Test-Path -LiteralPath $OutputPath)) {
 }
 
 Copy-Item -LiteralPath $cssSource -Destination $cssDestination -Force
+foreach ($asset in 'publisher.css','publisher.js') {
+    Copy-Item -LiteralPath (Join-Path $PSScriptRoot "pdmpublisher-site\$asset") -Destination (Join-Path $OutputPath "public\$asset") -Force
+}
 Write-Host "Custom main.css copied into $OutputPath/public."
 
-$outputFullPath = [IO.Path]::GetFullPath($OutputPath).TrimEnd([IO.Path]::DirectorySeparatorChar)
+$outputFullPath = (Resolve-Path -LiteralPath $OutputPath).ProviderPath.TrimEnd([IO.Path]::DirectorySeparatorChar)
 $utf8WithoutBom = New-Object Text.UTF8Encoding($false)
 $tocDirectory = Join-Path $OutputPath "src"
 $tocHtmlPath = Join-Path $tocDirectory "toc.html"
@@ -139,7 +142,9 @@ foreach ($htmlFile in $htmlFiles) {
         "$siteBaseUrl/$relativeUrl"
     }
 
-    $htmlContent = Get-Content -LiteralPath $htmlFile.FullName -Raw
+    $htmlContent = Get-Content -LiteralPath $htmlFile.FullName -Raw -Encoding UTF8
+    # Root pages use the root TOC. Only articles use the sidebar under src.
+    $pageToc = if ($relativeUrl.StartsWith("src/")) { $versionedTocBaseName } else { $versionedNavBaseName }
 
     if ($Language -ne "en-CA") {
         $localizedText = $languageSites[$Language].Text
@@ -158,7 +163,7 @@ foreach ($htmlFile in $htmlFiles) {
     $htmlContent = [regex]::Replace(
         $htmlContent,
         '(<meta\s+name=["'']docfx:tocrel["'']\s+content=["''])([^"'']*?)toc(?:\.[a-f0-9]{12})?\.html(["''])',
-        "`$1`$2$versionedTocBaseName.html`$3",
+        "`$1`$2$pageToc.html`$3",
         [Text.RegularExpressions.RegexOptions]::IgnoreCase
     )
 
@@ -187,11 +192,15 @@ foreach ($htmlFile in $htmlFiles) {
         $htmlContent = [regex]::Replace(
             $htmlContent,
             '(\b(?:href|src)=["''])(?:\.\./)*images/',
-            '$1https://pdmpublisher.com/help/images/',
+            '$1/help/images/',
             [Text.RegularExpressions.RegexOptions]::IgnoreCase
         )
     }
 
+    if ($Language -ne "en-CA") {
+        $localeFolder = $Language.ToLowerInvariant()
+        $htmlContent = $htmlContent.Replace('href="/help/src/', 'href="/help/' + $localeFolder + '/src/')
+    }
     $htmlContent = [regex]::Replace(
         $htmlContent,
         '\s*<link\s+rel=["'']canonical["''][^>]*>',
@@ -223,19 +232,21 @@ $($alternateTags -join "`r`n")
     <meta name="robots" content="$robotsContent" />
 "@
 
-    if ($relativeUrl -eq "index.html" -and $Language -eq "en-CA") {
+    if ($relativeUrl -eq "index.html") {
+        $pageDescription = [regex]::Match($htmlContent,'<meta name="description" content="([^"]+)"').Groups[1].Value
+        $pageTitle = [regex]::Match($htmlContent,'<h1[^>]*>([^<]+)').Groups[1].Value
         $tagsToInsert += @"
 
     <meta name="keywords" content="PDMPublisher, SOLIDWORKS PDM, SOLIDWORKS add-in, PDMDeploy, PDF export, DXF export, PDM task automation" />
     <meta name="author" content="Blue Byte Systems Inc." />
-    <meta property="og:title" content="PDMPublisher Help Center" />
-    <meta property="og:description" content="Setup, licensing, configuration, and troubleshooting documentation for PDMPublisher." />
+    <meta property="og:title" content="$pageTitle" />
+    <meta property="og:description" content="$pageDescription" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="$siteBaseUrl/" />
     <meta property="og:image" content="$siteBaseUrl/images/large_logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="PDMPublisher Help Center" />
-    <meta name="twitter:description" content="Official PDMPublisher documentation from Blue Byte Systems Inc." />
+    <meta name="twitter:title" content="$pageTitle" />
+    <meta name="twitter:description" content="$pageDescription" />
     <meta name="twitter:image" content="$siteBaseUrl/images/large_logo.png" />
     <script type="application/ld+json">
     {
@@ -286,7 +297,7 @@ if ($invalidRootLinks) {
     throw "The /help/ export still contains root-relative links outside /help/."
 }
 
-$deploymentNotePath = Join-Path (Split-Path -Parent $OutputPath) "FTP-DEPLOYMENT.txt"
+$deploymentNotePath = Join-Path (Split-Path -Parent $outputFullPath) "FTP-DEPLOYMENT.txt"
 $deploymentNote = @"
 PDMPublisher Help Center FTP deployment
 

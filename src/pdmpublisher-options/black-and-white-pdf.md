@@ -7,7 +7,7 @@ ms.topic: reference
 
 # Black-and-white PDF
 
-In task build **20261129** and later, open **Publish → PDF output** and select **Black-and-white PDF** to remove colored drawing lines from PDF output. The option is **unchecked by default**, including when opening existing task settings.
+In Publish, open PDF output and select the monochrome PDF option to remove color from drawing lines. This option is off by default for new and existing tasks.
 
 ![Publish tab showing the unchecked Black-and-white PDF option beside the PDF method setting](/images/pdmpublisher/screenshots/task-black-and-white-pdf.png)
 

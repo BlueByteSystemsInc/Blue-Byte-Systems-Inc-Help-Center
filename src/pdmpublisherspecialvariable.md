@@ -9,7 +9,7 @@ ms.topic: reference
 
 ## Search PDM variable placeholders
 
-In PDM task build **20261129** and later, open a field's placeholder menu and click **PDM Variables**. A separate dialog lets you search the vault's variables by name. Select a result and click **Insert** to add its placeholder at the cursor. This dialog opens regardless of the number of variables. Cancel or close the dialog to leave the field unchanged.
+Open a field's placeholder menu and select PDM Variables. Search for a vault variable by name, select it and click Insert to place its placeholder at the cursor. Cancel or close the dialog to leave the field unchanged.
 
 ![PDM Variables search dialog with Insert button](/images/pdmpublisher/screenshots/task-placeholder-search.png)
 

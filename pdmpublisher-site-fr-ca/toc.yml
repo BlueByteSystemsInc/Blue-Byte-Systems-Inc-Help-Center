@@ -1,10 +1,16 @@
 - name: Accueil
   href: index.md
-- name: PDM Professional
+- name: PDMPublisher PDM Task
   href: ../src-fr-ca/pdmpublisher.md
-- name: Complément SOLIDWORKS
+- name: PDMPublisher pour SOLIDWORKS
   href: ../src-fr-ca/pdmpublishersolidworks.md
 - name: PDMDeploy
   href: ../src-fr-ca/cdpdm.md
-- name: Contacter le support
-  href: mailto:support@bluebytesystemsinc.zohodesk.com
+- name: Notes de version
+  items:
+  - name: PDMPublisher PDM Task
+    href: ../src-fr-ca/pdmpublisher-task-release-notes.md
+  - name: PDMPublisher pour SOLIDWORKS
+    href: ../src-fr-ca/pdmpublishersolidworks-release-notes.md
+- name: Assistance
+  href: https://support.bluebyte.biz/

@@ -27,3 +27,5 @@ Use o **File Number** placeholders para extrair os primeiros 3, 4, 5, ou 6 dígi
 Se o arquivo exportado já existe no PDM, a tarefa PDM substitui o arquivo criando uma nova versão. O suplemento SOLIDWORKS faz o mesmo ao publicar através de um contexto de cofre selecionado e o usuário tem as permissões necessárias.
 
 Quando PDMPublisher adiciona ou verifica no arquivo exportado, o comentário de check-in identifica que o arquivo foi adicionado ou verificado pelo PDMPublisher.
+
+Ao substituir uma exportação existente, a tarefa faz o check out apenas do arquivo de saída. As referências permanecem intactas. A tarefa informa problemas de bloqueio ou permissão que impedem a atualização.

@@ -1,97 +1,76 @@
 ---
-title: PDMPublisher | SOLIDWORKS PDM
-description: Learn about PDMPublisher for SOLIDWORKS PDM Professional, including supported export formats, input files, requirements, installation, and licensing.
-ms.date: 08/13/2026
+title: PDM Task overview
+description: PDMPublisher PDM Task automatically publishes SOLIDWORKS files from SOLIDWORKS PDM to PDF, STEP, DXF and other formats. You can add annotations, apply conditions, merge PDFs and schedule publishing.
+ms.date: 12/18/2026
 ms.topic: overview
 ---
 
-# PDMPublisher
+# PDMPublisher PDM Task
 
-<p align="center">
-<img src="../images/pdmpublisher_logo.png" width="200" height="200"/>
+PDMPublisher PDM Task automatically publishes SOLIDWORKS files from SOLIDWORKS PDM to PDF, STEP, DXF and other formats. You can add annotations, apply conditions, merge PDFs and schedule publishing.
 
-Thank you for choosing [PDMPublisher](https://bluebyte.biz/product/pdmpublisher/)! 
+![Publish settings in PDM Administration](/images/pdmpublisher/screenshots/task-publish-output.png)
 
-> [!NOTE]
-> [Please consult the FAQ section to get answers for the most asked questions.](pdmpublisherfaq.md)
+[Watch the quick demo](pdmpublisherdemo.md) · [PDMPublisher for SOLIDWORKS](pdmpublishersolidworks.md)
 
+## Get started
 
-PDMPublisher is a SOLIDWORKS PDM task add-in that lets you save your SOLIDWORKS files using advanced filters and provides power capabilities to place custom properties/datacard, BOM quantities on PDFs and merge them.  
+### 1. Requirements
 
-> [!IMPORTANT]
-> This page describes the task configured in the SOLIDWORKS PDM Administration tool. To publish the document open in SOLIDWORKS by using reusable profiles, see [PDMPublisher for SOLIDWORKS](pdmpublishersolidworks.md).
+Use SOLIDWORKS PDM Professional 2018 SP0 or later. On each task computer, install the SOLIDWORKS version selected in the task for SOLIDWORKS files, Microsoft Word or Excel for the corresponding Office files, and Autodesk Inventor for Inventor files. HTML export requires eDrawings Professional.
 
-See [PDM Task vs SOLIDWORKS Add-in](pdmpublisher-product-differences.md) for a side-by-side comparison. Shared settings use the same reference pages in both documentation sections, with product-specific differences called out on each page.
+Check that the task account can open the source files and add or edit files in the output folder. If vault logging is enabled, check access to the log folder too.
 
-## Supported extensions
-With the PDM task version of PDMPublisher, you can export to the following formats:
+### 2. Install
 
-- PDF and MBD: `pdf`, `_3dpdf`
-- Drawings: `dwg`, `dxf`
-- eDrawings: `eprt`, `easm`, `edrw`
-- CAD and interchange: `step`, `igs`, `stl`, `x_t`, `x_b`, `sat`, `3dxml`, `3mf`, `ifc`, `u3d`, `wrl`, `vda`, `cgr`, `hcg`, `hsf`
-- Web and images: `html`, `xaml`, `jpg`, `tif`, `bmp`, `ai`, `psd`
+Install PDMPublisher in the vault with [PDMDeploy](updateaddinswithcdpdm.md). For a [trial](pdmpublishertrial.md), follow the confirmation email. If you purchased a license, your order email also provides installation instructions.
 
-The `pdf` format exports SOLIDWORKS drawings and converts Microsoft Word and Excel documents to PDF. The `_3dpdf` selection exports SOLIDWORKS parts and assemblies as 3D PDF.
+For a [manual installation](installingpdmaddins.md), download the CEX file, open Properties in Windows and select Unblock if it appears. Click OK, then import the file in PDM Administration.
 
-Drawing files can be exported as `dxf`. To create manufacturing-ready flat patterns from sheet metal parts, use [Export Sheet Metal Parts to 1:1 Flat Pattern DXF](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md).
+### 3. Activate your license
 
-The `html` format requires eDrawings Professional. See [File Formats](pdmpublisher-options/file-formats.md) for format names, source-file behavior, screenshots, and version-specific notes.
+After adding PDMPublisher to the vault, right click PDMPublisher in PDM Administration and select Manage license. Enter the key from your order or trial confirmation and click Activate. [License management](licensespdmpublisher.md).
 
-## Updating existing exported files
+### 4. Set up your first task
 
-Starting with task build **20261134**, updating an existing PDF, STEP or other exported file checks out only that output file. Its references are not checked out by this operation. The task replaces the output and attempts to check it back in.
+1. Open your vault in PDM Administration. Right click Tasks and choose New Task.
+2. Name the task, choose PDMPublisher and select the computers allowed to run it.
+3. On Publish, choose the input types, output formats, folder and filename. For assemblies, check the drawing template.
+4. Save the task and run it on a sample file. Check the output before scheduling it.
 
-The checkout skips the open-file precheck. If a file lock, permissions issue or another error prevents the update, the task still reports the failure.
+[More formats](propertiespagepdmpublisher.md) · [Publish settings in PDM Administration](options.md)
 
-Getting local copies of source documents and references is a separate operation controlled by the task's version settings.
+## Supported formats
 
-## Input files
-PDMPublisher can process individual SOLIDWORKS part files (`.sldprt`), drawing files (`.slddrw`), and assemblies (`.sldasm`) along with all their references. This ensures that all necessary components are correctly handled during processing, whether you're converting a single file or an entire assembly structure.  
+| Format | Source file types | Requirements and notes |
+| --- | --- | --- |
+| PDF (`.pdf`) | Drawings, Word documents and Excel workbooks | Select PDF for a standard document. |
+| 3D PDF (`.pdf`) | Parts and assemblies | Choose 3D PDF for an interactive model. |
+| DXF (`.dxf`), DWG (`.dwg`) | Drawings and sheet metal parts | For a part, open [Sheet Metal Settings](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md). |
+| eDrawings (`.eprt`, `.easm`, `.edrw`) | Parts, assemblies and drawings | The extension follows the source type. |
+| STEP (`.step`), IGES (`.igs`), STL (`.stl`), Parasolid (`.x_t`, `.x_b`), ACIS (`.sat`) | Models | Availability depends on the source and installed translators. |
+| HTML (`.html`) | Supported SOLIDWORKS files | Requires eDrawings Professional. |
+| PNG (`.png`), JPEG (`.jpg`), TIFF (`.tif`), BMP (`.bmp`), XAML (`.xaml`), Illustrator (`.ai`), Photoshop (`.psd`) | Supported SOLIDWORKS files | Check the available choices in [File Formats](pdmpublisher-options/file-formats.md). |
+| 3D XML (`.3dxml`), 3MF (`.3mf`), IFC (`.ifc`), Universal 3D (`.u3d`), VRML (`.wrl`), VDAFS (`.vda`), CATIA Graphics (`.cgr`), HCG (`.hcg`), HOOPS (`.hsf`) | Models | Availability depends on the source and installed translators. |
 
-- Single Part (`.sldprt`): Processes and converts a part file to the extensions above.  
-- Single Drawing (`.slddrw`): Processes individual drawings.  
-- Assembly with References (`.sldasm`): Automatically includes all referenced parts and subassemblies and their drawings.  
-- Microsoft Office Word and Excel: Office documents to PDF.
+## Supported input files
 
+SOLIDWORKS (`.sldprt`, `.sldasm`, `.slddrw`). Parts, assemblies and drawings. Configure how the task handles references.
 
-## Requirements
+Microsoft Office (`.doc`, `.docx`, `.xls`, `.xlsx`, `.xlsm`). Word documents and Excel workbooks for PDF export.
 
-The minimum version PDMPublisher supports is SOLIDWORKS PDM Professional 2018 SP0.  
-> [!TIP]
-> We highly recommend you use the latest version of PDM Professional.
-
-
-## Installation
-
-To install the PDMPublisher, you have two options:
-
-1. [Using PDMDeploy](/src/updateaddinswithcdpdm.html):  
-   You can use [PDMDeploy](/src/cdpdm.html) to install the add-in directly from the cloud. This is the recommended method.
-
-2. [Using the CEX File](/src/installingpdmaddins.html):  
-   Alternatively, you can download the `.cex` file from the *order email* you received after purchase. Once downloaded, import the `.cex` file into your vault via the Administration tool to complete the installation.
-    > [!WARNING]
-    > [Make sure to unblock the downloaded file.](/src/pdmqa.html)
+[Autodesk Inventor](pdmpublisher-inventor.md) (`.ipt`, `.iam`, `.idw`, `.dwg`). Parts, assemblies and drawings. Activate Inventor on each task computer and enable the corresponding input types.
 
 ## Updating the task
 
-Use PDMDeploy or import the supplied CEX file in PDM Administration. See [Update the PDMPublisher PDM Task](pdmpublisher-task-updater.md).
+In PDM Administration, right click PDMPublisher and choose Update PDMPublisher. Follow the prompts and check the installed build in the vault.
 
-## Consuming your license key
+[PDMDeploy](updateaddinswithcdpdm.md) · [Release notes](pdmpublisher-task-release-notes.md) · [Update from PDM Administration](pdmpublisher-task-updater.md)
 
-- The step requires that you have PDMPublisher added to your vault.
-- Before you can start using PDMPublisher, you must activate the product using the license key provided in the *order email*. To activate or deactivate your license, please follow the instructions in this [article](/src/licensespdmpublisher.html).  
-
-## Creating your first task
-Please follow the instructions in this [article](/src/propertiespagepdmpublisher.html).  
-
-## Theme Settings
-
-PDMPublisher can optionally follow the Windows light or dark app theme. Theme synchronization is controlled from the PDMPublisher add-in menu in the SOLIDWORKS PDM Administration tool. See [Theme Settings](pdmpublisher-theme-settings.md).
+See also · [Theme settings](pdmpublisher-theme-settings.md)
 
 ## Support
-For additional support, please contact us through the [contact](https://bluebyte.biz/contact/) page or via our support email support@bluebytesystemsinc.zohodesk.com.
 
-> [!NOTE]
-> Before reaching out, we highly suggest you read the content of this page. We have compiled these help topics to respond to the frequently asked questions by our customers.
+[Create a support ticket](https://support.bluebyte.biz/). If you need help, include the task build, source file type and any error message in your ticket.
+
+[Email support](mailto:support@bluebytesystemsinc.zohodesk.com) · [Troubleshooting and FAQ](pdmpublisherfaq.md)

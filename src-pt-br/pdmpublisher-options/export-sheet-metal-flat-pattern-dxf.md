@@ -1,92 +1,74 @@
 ---
-title: "Export Sheet Metal Parts to 1:1 Flat Pattern DXF | PDMPublisher Options"
-description: "Exportar padrões planos de chapa de metal como 1:1 DXF arquivos."
-ms.date: 10/09/2026
+title: Configurações de exportação de chapa metálica | PDMPublisher
+description: Exportar peças de chapa metálica em DXF ou DWG
+ms.date: 12/19/2026
 ms.topic: reference
 ---
 
-# Exportar peças de metal folha para 1:1 padrão plano DXF
+# Configurações de exportação de chapa metálica
 
-![Definição de padrão plano de chapa metálica de exportação em PDMPublisher para SOLIDWORKS](https://pdmpublisher.com/help/images/pdmpublisher/solidworks/ui-preview/Settings/Settings_Publish_Checkbox7_Export_sheet_metal_parts_to_1_1_flat_pattern_DXF_Light_100.png)
-Exporta peças de metal folha como 1:1 padrão plano DXF arquivos.
+Na Administração do PDM, abra a tarefa e selecione Publish. Em Specialized exports, ative Export sheet metal parts to DXF or DWG e abra Sheet Metal Settings. Escolha DXF ou DWG no canto superior direito.
 
-> [!NOTE]
-> Esta configuração e sua janela de configurações de padrão plano são compartilhadas pelo **PDM task** e **SOLIDWORKS add-in**.
+Escolha DXF para exportar apenas os contornos externos ou internos ou para inverter um eixo. O formato DWG inclui todos os contornos sem espelhamento. Se o SOLIDWORKS indicar falha ao exportar em DWG, tente DXF.
 
-![Current sheet metal flat pattern settings dialog](https://pdmpublisher.com/help/images/pdmpublisher/solidworks/ui-preview/Publish/Publish_Sheet_metal_Default_Light_100.png)
+## Planificação
 
-<a id="sheet-metal-flat-pattern-settings"></a>
-## Configurações do padrão plano do metal da folha
+![Geometria e linhas de dobra selecionadas](/images/pdmpublisher/screenshots/task-metal-flat.png)
 
-Selecione **Flat Pattern Settings** ao lado da opção principal para controlar quais entidades PDMPublisher escreve para o DXF.
+Escolha Flat pattern para planificar a peça. No exemplo, Flat pattern geometry inclui o perímetro e os recortes. Bend lines indica as dobras. Desmarque essa opção se precisar apenas das linhas de corte.
 
-| Opção | O que ele faz |
-| --- | --- |
-| **Export flat-pattern geometry** | Exporta o perfil externo achatado, recortes internos e outras bordas planas visíveis. Este é o ponto de partida normal para um DXF de fabricação e é selecionado por padrão. |
-| **Include hidden edges** | Adiciona bordas que estão escondidas no padrão plano. Deixe isso limpo para a maioria dos fluxos de trabalho de laser, plasma ou jato de água, a menos que o processo a jusante precise especificamente de geometria oculta. |
-| **Export bend lines** | Adiciona as linhas de dobra do padrão plano SOLIDWORKS para que a fabricação possa identificar onde as curvas ocorrem. |
-| **Include sketches** | Inclui entidades de esboço visíveis da parte de chapa metálica no DXF exportado. Use isto para fabricar marcas ou outra geometria de esboço que deve acompanhar o perfil. |
-| **Merge coplanar faces** | Merge rostos adjacentes que estão no mesmo plano, removendo linhas desnecessárias entre essas regiões coplanar. |
-| **Export library features** | Inclui geometria criada por recursos da biblioteca SOLIDWORKS. |
-| **Export forming tools** | Inclui geometria que representa características da ferramenta de formação, tais como louros, lanças, embosses ou características formadas semelhantes. O resultado exato também depende das configurações do documento SOLIDWORKS sheet-metal. |
-| **Export bounding box** | Adiciona a caixa de delimitação retangular em torno do padrão plano. Isso pode ser útil para estimar o tamanho do estoque ou aninhamento. |
-| **Only export the inner diameter of countersink holes (Hole feature)** | Para contadores criados com o SOLIDWORKS Hole Wizard, exporta o diâmetro do orifício interno e omite o contorno maior dos contadores. Isso pode fornecer geometria de corte mais limpa quando o contador é criado em uma operação posterior. |
-| **Export each sheet-metal body to a separate DXF** | Para uma peça de chapa metálica multicorpo, cria um DXF de padrão plano separado para cada corpo de chapa metálica. Deixe esta opção desativada quando a peça precisar produzir apenas um DXF. |
-| **Append `-FlatPattern` to the flat pattern DXF file name** | Adiciona `-FlatPattern` antes de `.dxf`. Habilite-o quando um desenho e sua parte de folha-metal associada podem tanto exportar para DXF, impedindo uma saída de substituir a outra. |
+Hidden edges inclui arestas ocultas e Sketches inclui esboços. Merge coplanar faces remove divisões entre faces adjacentes no mesmo plano. Library features e Forming tools incluem recursos de biblioteca e ferramentas de conformação. Bounding box desenha um retângulo para estimar o material necessário.
 
-> [!IMPORTANT]
-> No suplemento SOLIDWORKS e na Tarefa PDM, exportar cada corpo de chapa metálica para um DXF separado requer a opção principal de exportação de padrão plano e **Export each sheet-metal body to a separate DXF** em **Flat Pattern Settings**. [Split Bodies](split-bodies.md) não é necessário e não controla a saída DXF de padrões planos de chapa metálica.
+Para furos escareados compatíveis do Assistente de Perfuração, a primeira caixa abaixo da linha mantém apenas o diâmetro menor. A segunda acrescenta `-FlatPattern` ao nome do arquivo para evitar conflitos com desenhos.
 
-> [!TIP]
-> Para uma fabricação típica DXF, comece com **Export flat-pattern geometry** e **Export bend lines**. Adicione esboços, ferramentas de formação ou a caixa limite apenas quando seu processo de fabricação consumir essas entidades.
+Single file reúne os corpos. Separate file for each body cria um arquivo por corpo. Use essa opção com Face ou Loops quando houver várias planificações.
 
-<a id="model-views-to-export"></a>
-## Vistas de Modelo a Exportar
+## Face
 
-A secção inferior da janela permite- lhe exportar as vistas do modelo SOLIDWORKS para o DXF. As escolhas predefinidas são:
+![Face nomeada com o campo de nome vazio](/images/pdmpublisher/screenshots/task-metal-face.png)
 
-| Ver | Direcção representada |
-| --- | --- |
-| `*Front` | Vista frontal |
-| `*Back` | Visão traseira |
-| `*Top` | Vista superior |
-| `*Bottom` | Vista inferior |
-| `*Left` | Visão esquerda |
-| `*Right` | Vista direita |
-| `*Isometric` | Vista isométrica |
+Face exporta uma face plana com os recortes. Flat pattern fixed face usa a face fixa da planificação. Largest planar face exige que uma única face plana tenha a maior área. Em caso de empate, escolha a face fixa ou Named face.
 
-Selecione a caixa de seleção ao lado de cada visualização que deseja exportar.
+No campo Face name da imagem, digite o nome atribuído no SOLIDWORKS, por exemplo `LASER_FACE`. Se a regra não identificar uma única face, a tarefa ignora essa exportação e informa o arquivo e a configuração.
 
-> [!IMPORTANT]
-> A seleção de uma ou mais views de modelo altera a exportação de uma exportação de padrão plano de chapa metálica para uma exportação de anotação SOLIDWORKS. Se o seu objetivo é um perfil desenvolvido pronto para fabricação, deixe todas as visualizações do modelo limpas e use as configurações de padrão plano acima.
+## Contornos
 
-<a id="add-a-custom-view"></a>
-### Adicionar uma visão personalizada
+![Face fixa com dois furos e um rasgo](/images/pdmpublisher/screenshots/task-metal-loops.png)
 
-Você também pode exportar uma visão nomeada salva na parte SOLIDWORKS:
+Escolha Loops e use as mesmas regras de seleção da face. Outer loop only exporta apenas o perímetro e Inner loops only apenas os dois furos e o rasgo. Ambas as opções exigem DXF. All loops inclui o perímetro e os três recortes em DXF ou DWG.
 
-1. Digite o nome exato da vista SOLIDWORKS na caixa de texto.
-2. Selecione a caixa de seleção ao lado da caixa de texto se a nova visão deve ser habilitada imediatamente.
-3. Selecione **+** para adicionar a visualização à lista.
-4. Para remover uma visualização personalizada, digite seu nome e selecione **-**.
+## Vistas do modelo
 
-Os nomes de visualização personalizados devem corresponder aos nomes armazenados no modelo SOLIDWORKS. As visualizações padrão usam seus nomes de API SOLIDWORKS, incluindo o `*` líder.
+![Vistas padrão e campo para uma vista personalizada](/images/pdmpublisher/screenshots/task-metal-views.png)
 
-<a id="recommended-configurations"></a>
-## Configurações recomendadas
+Em Model views, selecione pelo menos uma vista da configuração ativa. Para uma vista salva, digite o nome em Custom view name e clique em Add view. A vista deve existir em cada peça.
 
-| Objetivo | Seleção recomendada |
-| --- | --- |
-| Perfil básico de corte | **Export flat-pattern geometry** |
-| Corte e flexão | **Export flat-pattern geometry** e **Export bend lines** |
-| Incluir marcas de fabrico | Adicionar **Include sketches** |
-| Mostrar as funcionalidades formadas | Adicionar **Export forming tools** |
-| Gravar as dimensões das existências necessárias | Adicionar **Export bounding box** |
-| Exportar uma peça de chapa metálica multicorpo | Ativar **Export each sheet-metal body to a separate DXF** |
-| Evite uma colisão de arquivos DXF | Activar o **Append `-FlatPattern` to the flat pattern DXF file name** |
-| Exportar uma visão de modelo projetada em vez do padrão desdobrado | Selecione a entrada necessária em **Model views to export** |
+Also export a flat pattern for each body acrescenta as planificações. Single file agrupa as vistas. Separate file for each view cria um arquivo com o nome de cada vista.
 
-> [!NOTE]
-> O formato de arquivo DXF não precisa ser selecionado separadamente para esta característica padrão plano.
+## Configurações avançadas
 
-Os primeiros oito controles de geometria e o controle da caixa-limite correspondem às opções de exportação SOLIDWORKS sheet-metal DXF. Para mais informações técnicas, consulte a documentação [SOLIDWORKS `IExportToDWG2` API](https://help.solidworks.com/2026/English/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartDoc~IExportToDWG2.html).
+![Campos desativados com as preferências originais](/images/pdmpublisher/screenshots/task-metal-advanced.png)
+
+Expanda Advanced settings. Deixe Override SOLIDWORKS export preferences desmarcado para usar as preferências do computador da tarefa. Marque a opção para editar os campos desativados na imagem.
+
+Escolha R2018, R2013, R2010 ou R2007 conforme o software de destino. Mantenha a orientação do modelo ou inverta X ou Y em DXF. Escolha fontes AutoCAD STANDARD ou TrueType e estilos de linha do AutoCAD ou SOLIDWORKS.
+
+Ative Use a custom mapping file e clique em Browse para mapear entidades para camadas. O computador da tarefa precisa conseguir ler o arquivo.
+
+Merge nearby endpoints une extremidades dentro de uma tolerância positiva em milímetros. Splines preserva curvas e Polylines cria segmentos retos.
+
+### Arquivo de mapeamento personalizado
+
+Marque Override SOLIDWORKS export preferences e Use a custom mapping file. Use Browse para escolher um caminho fixo ou a seta no campo para inserir os mesmos marcadores de Export Location e Filename.
+
+![Pasta raiz do cofre seguida pelo caminho de Laser.map](/images/pdmpublisher/screenshots/task-metal-mapping.png)
+
+Selecione Vault root folder e digite `\Standards\Laser.map` depois do marcador. A tarefa salva o seguinte modelo.
+
+`(VaultRootFolder)\Standards\Laser.map`
+
+A tarefa resolve o caminho para cada configuração no computador da tarefa. Se a raiz local do cofre for `C:\Projects`, o arquivo será `C:\Projects\Standards\Laser.map`. Em caso de erro, confira o caminho indicado e a permissão de leitura da conta da tarefa.
+
+OK mantém as alterações, Cancel descarta as alterações e Reset defaults restaura os valores iniciais. Salve a tarefa.
+
+No PDMPublisher para SOLIDWORKS, use Flat Pattern Settings para exportar a planificação em DXF.

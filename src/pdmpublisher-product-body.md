@@ -491,10 +491,10 @@ _enableSearch: false
       <p>Publish multiple part and assembly configurations, include configuration names, and filter which configurations are released.</p>
       <span class="bb-product-body__external">Feature guide <span aria-hidden="true">&#8599;</span></span>
     </a>
-    <a class="bb-product-body__capability" href="https://pdmpublisher.com/help/src/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.html" target="_blank" rel="noopener noreferrer" aria-label="Open flat-pattern DXF feature guide in a new tab">
+    <a class="bb-product-body__capability" href="https://pdmpublisher.com/help/src/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.html" target="_blank" rel="noopener noreferrer" aria-label="Open the sheet metal export guide in a new tab">
       <span class="bb-product-body__capability-icon" aria-hidden="true"><i class="ti ti-vector-bezier"></i></span>
-      <h3>Flat-pattern DXF</h3>
-      <p>Export sheet-metal flat patterns with manufacturing-friendly DXF settings, bend lines, sketches, and bounding boxes.</p>
+      <h3>Sheet metal DXF and DWG</h3>
+      <p>Export flat patterns, planar faces, selected contours or model views to DXF or DWG.</p>
       <span class="bb-product-body__external">Feature guide <span aria-hidden="true">&#8599;</span></span>
     </a>
     <a class="bb-product-body__capability" href="https://pdmpublisher.com/help/src/pdmpublisher-options/split-bodies.html" target="_blank" rel="noopener noreferrer" aria-label="Open split-body output feature guide in a new tab">

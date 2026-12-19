@@ -13,7 +13,7 @@ Current tasks store a structured report in the vault. Older tasks can build the 
 
 ## Recovered retries
 
-Starting with build **20261137**, an output that succeeds after a retry shows one **Saved after recovery** row. The earlier failed attempts do not count as errors.
+When an output succeeds after a retry, the report shows one Saved after recovery row. Earlier attempts do not count as errors.
 
 For example, if a PDF cannot initially be checked in but succeeds after recovery, the summary shows **Saved: 1 | Omitted: 0 | Failed: 0 | Recovered: 1**. Recovered outputs are included in the Saved count.
 

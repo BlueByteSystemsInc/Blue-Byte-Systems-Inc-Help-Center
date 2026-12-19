@@ -13,13 +13,13 @@ Uses the Windows **Microsoft Print to PDF** printer path when creating PDFs.
 
 Use this only when the normal PDF export path does not match your environment or output requirements.
 
-Starting with **PDM task build 20261136**, native PDF and 3D PDF exports do not automatically open the saved PDF in a viewer. This helps keep generated files available for publishing into PDM.
+Native PDF and 3D PDF exports leave the viewer closed so the task can publish the files to PDM.
 
-For monochrome drawing output, enable [Black-and-white PDF](black-and-white-pdf.md) under **Publish → PDF output** (task build 20261129 and later). This option also works with native PDF export.
+For monochrome drawings, open PDF output under Publish and select the [monochrome PDF option](black-and-white-pdf.md). This option also works with native PDF export.
 
 ## Drawing preparation before PDF output
 
-In **PDM task build 20261131 and later**, preparation runs automatically for both native PDF export and Microsoft Print to PDF. There is no additional checkbox.
+The task prepares drawings automatically for native PDF export and Microsoft Print to PDF. No additional setting is needed.
 
 1. Activate each sheet selected by [Sheets to Export](sheets-to-export.md).
 2. Resolve lightweight drawing views and load referenced models that are not already loaded.

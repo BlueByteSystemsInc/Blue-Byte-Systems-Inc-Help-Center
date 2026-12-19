@@ -1,7 +1,7 @@
 ---
 title: Split Bodies | PDMPublisher Options
 description: Export multi-body parts into separate body files.
-ms.date: 10/06/2026
+ms.date: 12/15/2026
 ms.topic: reference
 ---
 
@@ -26,4 +26,10 @@ When **Split Bodies** is enabled, select **Cut-list item grouping...** on the Pu
 The grouping choice is stored with the task and is included when task settings are imported, exported, or shared by PIN. Existing tasks continue to use **Every body** until the setting is changed.
 
 > [!IMPORTANT]
-> This does not apply to sheet-metal flat-pattern exports. In the SOLIDWORKS add-in, enable [Export Sheet Metal Parts to 1:1 Flat Pattern DXF](export-sheet-metal-flat-pattern-dxf.md), then select **Export each sheet-metal body to a separate DXF** under **Flat Pattern Settings**. **Split Bodies** is not required for that workflow.
+> For sheet metal in a PDM task, open [Sheet Metal Settings](export-sheet-metal-flat-pattern-dxf.md#multiple-bodies) and choose Separate file for each body. In PDMPublisher for SOLIDWORKS, open Flat Pattern Settings and choose a separate DXF for each body. Neither option requires Split bodies.
+
+## Inventor solid bodies
+
+In the PDM task, **Split bodies** can export each solid body of an Inventor part separately; these copies contain geometry without the original feature history or sheet metal definition, and cut list grouping does not apply.
+
+See [Publish Inventor Files](../pdmpublisher-inventor.md).

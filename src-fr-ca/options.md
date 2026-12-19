@@ -53,7 +53,7 @@ Examinez ces paramètres avant d'enregistrer une nouvelle tâche :
 | Demander à l'utilisateur de sélectionner la configuration au démarrage | Prompte l'utilisateur pour la configuration lorsque la tâche commence. | [Ouvrir](pdmpublisher-options/ask-user-to-select-configuration-on-startup.md) |
 | Demander à l'utilisateur de spécifier les fichiers lors du lancement de la tâche | Il invite l'utilisateur à choisir les fichiers, les références et les formats au lancement. | [Ouvrir](pdmpublisher-options/ask-user-to-specify-files-on-task-launch.md) |
 | Archiver tous les documents exportés (.zip) | Crée un paquet ZIP contenant les fichiers exportés. | [Ouvrir](pdmpublisher-options/archive-all-exported-documents.md) |
-| Exporter des pièces en tôle à 1:1 plan DXF | Exporte des motifs plats en tôle en fichiers 1:1 DXF. | [Ouvrir](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) |
+| Exporter les pièces de tôlerie en DXF ou DWG | Choisissez une mise à plat, une face, des contours ou des vues. | [Ouvrir](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) |
 | Corps divisés | Enregistre les pièces multi-corps comme fichiers de corps séparés. | [Ouvrir](pdmpublisher-options/split-bodies.md) |
 | Utilisez Microsoft Print To PDF pour enregistrer les PDF | Utilise le chemin d'imprimante Windows PDF pour la création de PDF. | [Ouvrir](pdmpublisher-options/use-microsoft-print-to-pdf.md) |
 

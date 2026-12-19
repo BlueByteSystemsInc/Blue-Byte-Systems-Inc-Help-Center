@@ -65,7 +65,7 @@ Com PDMPublisher, você pode exportar para os seguintes formatos:
 
 O formato `pdf` exporta desenhos SOLIDWORKS e converte documentos Microsoft Word e Excel para PDF. A seleção `_3dpdf` exporta peças e conjuntos SOLIDWORKS como 3D PDF.
 
-Arquivos de desenho podem ser exportados como `dxf`. Para criar padrões planos de fabricação de peças de chapa de metal, use [Export Sheet Metal Parts to 1:1 Flat Pattern DXF](/src/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.html).
+[Exportar peças de chapa metálica em DXF ou DWG](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md). Escolha a planificação, uma face, contornos ou vistas.
 
 O formato `html` requer eDrawings Professional. Veja [Formatos de arquivo](/src/pdmpublisher-options/file-formats.html) para nomes de formato, comportamento de arquivo fonte, capturas de tela e notas específicas de versão.
 

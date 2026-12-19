@@ -40,6 +40,10 @@
       <meta name="loc:downloadPdf" content="{{__global.downloadPdf}}">
 
       <script type="module" src="./{{_rel}}public/docfx.min.js"></script>
+      {{#_pdmpublisherOnly}}
+      <link rel="stylesheet" href="{{_rel}}public/publisher.css">
+      <script defer src="{{_rel}}public/publisher.js"></script>
+      {{/_pdmpublisherOnly}}
 
       <script>
         const theme = localStorage.getItem('theme') || 'auto'
@@ -63,14 +67,14 @@
     {{^_embedArticleOnly}}
     <header class="bg-body border-bottom">
       {{^_disableNavbar}}
-      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+      <nav id="autocollapse" class="navbar {{#_pdmpublisherOnly}}navbar-expand-lg{{/_pdmpublisherOnly}}{{^_pdmpublisherOnly}}navbar-expand-md{{/_pdmpublisherOnly}}" role="navigation">
         <div class="container-xxl flex-nowrap">
           <a class="navbar-brand" href="{{_appLogoUrl}}{{^_appLogoUrl}}{{_rel}}index.html{{/_appLogoUrl}}">
-            <img id="logo" class="svg" src="{{_rel}}{{{_appLogoPath}}}{{^_appLogoPath}}logo.svg{{/_appLogoPath}}" alt="{{_appName}}" >
-            {{#_pdmpublisherOnly}}Help{{/_pdmpublisherOnly}}{{^_pdmpublisherOnly}}{{_appName}}{{/_pdmpublisherOnly}}
+            <img id="logo" class="svg" src="{{_rel}}{{{_appLogoPath}}}{{^_appLogoPath}}logo.svg{{/_appLogoPath}}" alt="{{#_pdmpublisherOnly}}PDMPublisher logo{{/_pdmpublisherOnly}}{{^_pdmpublisherOnly}}{{_appName}}{{/_pdmpublisherOnly}}" >
+            {{#_pdmpublisherOnly}}PDMPublisher{{/_pdmpublisherOnly}}{{^_pdmpublisherOnly}}{{_appName}}{{/_pdmpublisherOnly}}
           </a>
-          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="bi bi-three-dots"></i>
+          <button class="btn btn-lg {{#_pdmpublisherOnly}}d-lg-none{{/_pdmpublisherOnly}}{{^_pdmpublisherOnly}}d-md-none{{/_pdmpublisherOnly}} border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi {{#_pdmpublisherOnly}}bi-list{{/_pdmpublisherOnly}}{{^_pdmpublisherOnly}}bi-three-dots{{/_pdmpublisherOnly}}"></i>
           </button>
           <div class="collapse navbar-collapse" id="navpanel">
             <div id="navbar">
@@ -114,8 +118,8 @@
             <img class="bbs-content-trials-logo" src="{{_rel}}images/large_logo.png" alt="Blue Byte Systems Inc.">
             <span class="bbs-content-trials-text">
               {{#_pdmpublisherOnly}}
-              <span class="bbs-content-trials-title">Get a trial</span>
-              <span class="bbs-content-trials-note">For PDMPublisher for SOLIDWORKS PDM Professional (Task version). No commitment or credit card required. Professional email required.</span>
+              <span class="bbs-content-trials-title">{{_trialTitle}}</span>
+              <span class="bbs-content-trials-note">{{_trialNote}}</span>
               {{/_pdmpublisherOnly}}
               {{^_pdmpublisherOnly}}
               <span class="bbs-content-trials-title">Get a 7-day trial</span>
@@ -130,11 +134,11 @@
             </a>
             {{/_pdmpublisherOnly}}
             <a class="bbs-content-trial-button btn btn-primary btn-sm" href="https://bluebyte.biz/product/pdmpublisher-trial/">
-              <span>Request PDM Task trial</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              <span>{{#_pdmpublisherOnly}}{{_trialButton}}{{/_pdmpublisherOnly}}{{^_pdmpublisherOnly}}Request PDM Task trial{{/_pdmpublisherOnly}}</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i>
             </a>
             {{#_pdmpublisherOnly}}
-            <a class="bbs-content-trial-button btn btn-primary btn-sm" href="https://bluebyte.biz/contact/" target="_blank" rel="noopener noreferrer">
-              <span>Request SOLIDWORKS add-in license</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            <a class="bbs-content-trial-button btn btn-primary btn-sm" href="https://bluebyte.biz/contact/">
+              <span>{{_licenseButton}}</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i>
             </a>
             {{/_pdmpublisherOnly}}
           </div>

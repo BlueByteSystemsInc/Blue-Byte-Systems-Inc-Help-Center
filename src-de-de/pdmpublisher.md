@@ -1,93 +1,76 @@
 ---
-title: "PDMPublisher | SOLIDWORKS"
-description: "Erfahren Sie mehr über PDMPublisher für SOLIDWORKS PDM Professional, einschließlich unterstützter Exportformate, Eingabedateien, Anforderungen, Installation und Lizenzierung."
-ms.date: 08/13/2026
+title: PDM Aufgabe im Überblick
+description: PDMPublisher PDM Task veröffentlicht SOLIDWORKS Dateien aus SOLIDWORKS PDM automatisch als PDF, STEP, DXF und in weiteren Formaten. Sie können Anmerkungen hinzufügen, Bedingungen festlegen, PDF Dokumente zusammenführen und die Veröffentlichung planen.
+ms.date: 12/18/2026
 ms.topic: overview
 ---
 
-# PDMPublisher
+# PDMPublisher PDM Task
 
-<p align="center">
-<img src="https://pdmpublisher.com/help/images/pdmpublisher_logo.png" width="200" height="200"/>
+PDMPublisher PDM Task veröffentlicht SOLIDWORKS Dateien aus SOLIDWORKS PDM automatisch als PDF, STEP, DXF und in weiteren Formaten. Sie können Anmerkungen hinzufügen, Bedingungen festlegen, PDF Dokumente zusammenführen und die Veröffentlichung planen.
 
-Vielen Dank, dass Sie [PDMPublisher](https://bluebyte.biz/product/pdmpublisher/) gewählt haben!
+![Einstellungen für die Veröffentlichung in der PDM Verwaltung](/images/pdmpublisher/screenshots/task-publish-output.png)
 
-> [!NOTE]
-> [Bitte konsultieren Sie den FAQ-Bereich, um Antworten auf die am häufigsten gestellten Fragen zu erhalten.] ](pdmpublisherfaq.md)
+[Kurzdemo ansehen](pdmpublisherdemo.md) · [PDMPublisher für SOLIDWORKS](pdmpublishersolidworks.md)
 
+## Erste Schritte
 
-PDMPublisher ist ein SOLIDWORKS PDM-Task-Add-in, mit dem Sie Ihre SOLIDWORKS-Dateien mit erweiterten Filtern speichern können, und bietet Stromversorgungsmöglichkeiten, um benutzerdefinierte Eigenschaften / Datenkarten, Stücklistengrößen auf PDFs zu platzieren und sie zusammenzuführen.
+### 1. Voraussetzungen
 
-> [!IMPORTANT]
-> Diese Seite beschreibt die im PDM-Verwaltungstool SOLIDWORKS konfigurierte Aufgabe. Um das in SOLIDWORKS geöffnete Dokument unter Verwendung wiederverwendbarer Profile zu veröffentlichen, siehe [PDMPublisher für SOLIDWORKS](pdmpublishersolidworks.md).
+Verwenden Sie mindestens SOLIDWORKS PDM Professional 2018 SP0. Installieren Sie auf jedem ausführenden Computer die in der Aufgabe gewählte Version von SOLIDWORKS für SOLIDWORKS Dateien, Word oder Excel für die entsprechenden Office Dokumente und Autodesk Inventor für Inventor Dateien. Für HTML benötigen Sie eDrawings Professional.
 
-Siehe [PDM Task vs SOLIDWORKS Add-in](pdmpublisher-product-differences.md) für einen Side-by-Side-Vergleich. Gemeinsame Einstellungen verwenden in beiden Dokumentationsabschnitten die gleichen Referenzseiten, wobei produktspezifische Unterschiede auf jeder Seite angezeigt werden.
+Das Aufgabenkonto muss die Quelldateien öffnen und Dateien im Zielordner hinzufügen oder bearbeiten können. Prüfen Sie bei aktivierter Protokollierung auch den Zugriff auf den Protokollordner.
 
-<a id="supported-extensions"></a>
-## Unterstützte Erweiterungen
-Mit der PDM-Task-Version von PDMPublisher können Sie in die folgenden Formate exportieren:
+### 2. Installation
 
-- PDF und MBD: `pdf`, `_3dpdf`
-- Zeichnungen: `dwg`, `dxf`
-- eDrawings: `eprt`, `easm`, `edrw`
-- CAD und Austausch: `step`, `igs`, `stl`, `x_t`, `x_b`, `sat`, `3dxml`, `3mf`, `ifc`, `u3d`, `wrl`, `vda`, `cgr`, `hcg`, `hsf`
-- Web und Bilder: `html`, `xaml`, `jpg`, `tif`, `bmp`, `ai`, `psd`
+Installieren Sie PDMPublisher mit [PDMDeploy](updateaddinswithcdpdm.md) im Tresor. Folgen Sie für die [Testversion](pdmpublishertrial.md) den Anweisungen in der Bestätigung. Nach dem Kauf finden Sie diese auch in der Bestellbestätigung.
 
-Das `pdf`-Format exportiert SOLIDWORKS-Zeichnungen und konvertiert Microsoft Word- und Excel-Dokumente in PDF. Die `_3dpdf`-Auswahl exportiert SOLIDWORKS Teile und Baugruppen als 3D PDF.
+Für die [manuelle Installation](installingpdmaddins.md) laden Sie die CEX Datei herunter und öffnen die Eigenschaften in Windows. Wählen Sie gegebenenfalls Zulassen. Klicken Sie auf OK und importieren Sie die Datei in der PDM Verwaltung.
 
-Zeichnungsdateien können als `dxf` exportiert werden. Um fertigungsfertige flache Muster aus Blechteilen zu erstellen, verwenden Sie [Export Sheet Metal Parts to 1:1 Flat Pattern DXF](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md).
+### 3. Lizenz aktivieren
 
-Das `html` Format erfordert eDrawings Professional. Siehe [Dateiformate](pdmpublisher-options/file-formats.md) für Formatnamen, Quelldateiverhalten, Screenshots und versionenspezifische Notizen.
+Klicken Sie nach dem Hinzufügen zum Tresor mit der rechten Maustaste auf PDMPublisher und wählen Sie Manage license. Geben Sie den Lizenzschlüssel aus der Bestätigung ein und klicken Sie auf Activate. [Lizenzverwaltung](licensespdmpublisher.md).
 
-<a id="input-files"></a>
-## Eingabedateien
-PDMPublisher kann einzelne SOLIDWORKS-Teildateien (`.sldprt`), Zeichnungsdateien (`.slddrw`) und Baugruppen (`.sldasm`) zusammen mit all ihren Referenzen verarbeiten. Dies stellt sicher, dass alle notwendigen Komponenten während der Verarbeitung korrekt behandelt werden, unabhängig davon, ob Sie eine einzelne Datei oder eine gesamte Assemblystruktur konvertieren.
+### 4. Erste Aufgabe einrichten
 
-- Single Part (`.sldprt`): Verarbeitet und konvertiert eine Teiledatei in die oben genannten Erweiterungen.
-- Einzelzeichnung (`.slddrw`): Verarbeitet einzelne Zeichnungen.
-- Baugruppe mit Referenzen (`.sldasm`): Schließt automatisch alle referenzierten Teile und Baugruppen und deren Zeichnungen ein.
-- Microsoft Office Word und Excel: Office-Dokumente zu PDF.
+1. Öffnen Sie den Tresor in der PDM Verwaltung. Klicken Sie mit der rechten Maustaste auf Aufgaben und wählen Sie Neue Aufgabe.
+2. Benennen Sie die Aufgabe, wählen Sie PDMPublisher und die ausführenden Computer aus.
+3. Wählen Sie unter Publish die Eingabedateien, Ausgabeformate, den Ordner und den Dateinamen. Prüfen Sie bei Baugruppen die Zeichnungsvorlage.
+4. Speichern Sie die Aufgabe und testen Sie eine Beispieldatei. Prüfen Sie das Ergebnis vor der Zeitplanung.
 
+[Weitere Formate](propertiespagepdmpublisher.md) · [Einstellungen für die Veröffentlichung in der PDM Verwaltung](options.md)
 
-<a id="requirements"></a>
-## Anforderungen
+## Unterstützte Formate
 
-Die minimale Version PDMPublisher unterstützt SOLIDWORKS PDM Professional 2018 SP0.
-> [!TIP]
-> Wir empfehlen Ihnen dringend, die neueste Version von PDM Professional zu verwenden.
+| Format | Quelldateien | Voraussetzungen und Hinweise |
+| --- | --- | --- |
+| PDF (`.pdf`) | Zeichnungen, Word Dokumente und Excel Arbeitsmappen | Wählen Sie PDF für ein normales Dokument. |
+| 3D PDF (`.pdf`) | Teile und Baugruppen | Wählen Sie 3D PDF für ein interaktives Modell. |
+| DXF (`.dxf`), DWG (`.dwg`) | Zeichnungen und Blechteile | Öffnen Sie bei Blechteilen die [Blecheinstellungen](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md). |
+| eDrawings (`.eprt`, `.easm`, `.edrw`) | Teile, Baugruppen und Zeichnungen | Die Erweiterung richtet sich nach dem Quelltyp. |
+| STEP (`.step`), IGES (`.igs`), STL (`.stl`), Parasolid (`.x_t`, `.x_b`), ACIS (`.sat`) | Modelle | Die Auswahl hängt von der Quelle und den installierten Konvertern ab. |
+| HTML (`.html`) | Unterstützte SOLIDWORKS Dateien | Erfordert eDrawings Professional. |
+| PNG (`.png`), JPEG (`.jpg`), TIFF (`.tif`), BMP (`.bmp`), XAML (`.xaml`), Illustrator (`.ai`), Photoshop (`.psd`) | Unterstützte SOLIDWORKS Dateien | Prüfen Sie die [Dateiformate](pdmpublisher-options/file-formats.md). |
+| 3D XML (`.3dxml`), 3MF (`.3mf`), IFC (`.ifc`), Universal 3D (`.u3d`), VRML (`.wrl`), VDAFS (`.vda`), CATIA Graphics (`.cgr`), HCG (`.hcg`), HOOPS (`.hsf`) | Modelle | Die Auswahl hängt von der Quelle und den installierten Konvertern ab. |
 
+## Unterstützte Eingabedateien
 
-<a id="installation"></a>
-## Installation
+SOLIDWORKS (`.sldprt`, `.sldasm`, `.slddrw`). Teile, Baugruppen und Zeichnungen. Legen Sie fest, wie die Aufgabe Referenzen behandelt.
 
-Um das PDMPublisher zu installieren, haben Sie zwei Optionen:
+Microsoft Office (`.doc`, `.docx`, `.xls`, `.xlsx`, `.xlsm`). Word Dokumente und Excel Arbeitsmappen für die Ausgabe als PDF.
 
-1. [Verwendung von PDMDeploy](/src/updateaddinswithcdpdm.html):
-Sie können [PDMDeploy](/src/cdpdm.html) verwenden, um das Add-in direkt aus der Cloud zu installieren. Dies ist die empfohlene Methode.
+Autodesk Inventor (`.ipt`, `.iam`, `.idw`, `.dwg`). Teile, Baugruppen und Zeichnungen. Aktivieren Sie Inventor auf jedem ausführenden Computer und wählen Sie die entsprechenden Eingabetypen.
 
-2. [Verwendung der CEX-Datei](/src/installingpdmaddins.html):
-Alternativ können Sie die `.cex`-Datei aus der * Bestell-E-Mail * herunterladen, die Sie nach dem Kauf erhalten haben. Importieren Sie nach dem Download die `.cex`-Datei über das Administrationstool in Ihren Tresor, um die Installation abzuschließen.
-    > [!WARNING]
-    > [Achten Sie darauf, die heruntergeladene Datei zu entsperren.](/src/pdmqa.html)
+## Aufgabe aktualisieren
 
-<a id="consuming-your-license-key"></a>
-## Verbrauchen Sie Ihren Lizenzschlüssel
+Klicken Sie in der PDM Verwaltung mit der rechten Maustaste auf PDMPublisher und wählen Sie Update PDMPublisher. Folgen Sie den Anweisungen und prüfen Sie die installierte Version im Tresor.
 
-- Der step erfordert, dass Sie PDMPublisher zu Ihrem Tresor hinzugefügt haben.
-- Bevor Sie mit der Verwendung von PDMPublisher beginnen können, müssen Sie das Produkt mit dem in der * Bestell-E-Mail * angegebenen Lizenzschlüssel aktivieren. Um Ihre Lizenz zu aktivieren oder zu deaktivieren, folgen Sie bitte den Anweisungen in diesem [Artikel](/src/licensespdmpublisher.html).
+[PDM Aufgabe aktualisieren](pdmpublisher-task-updater.md) · [PDMDeploy](updateaddinswithcdpdm.md) · [Versionshinweise](pdmpublisher-task-release-notes.md)
 
-<a id="creating-your-first-task"></a>
-## Erstellen Sie Ihre erste Aufgabe
-Bitte folgen Sie den Anweisungen in diesem [Artikel](/src/propertiespagepdmpublisher.html).
+Siehe auch · [Designeinstellungen](pdmpublisher-theme-settings.md)
 
-<a id="theme-settings"></a>
-## Themeneinstellungen
+## Support
 
-PDMPublisher kann optional dem Windows Light oder Dark App Theme folgen. Die Theme-Synchronisation wird über das PDMPublisher-Additionsmenü im SOLIDWORKS PDM-Administrationstool gesteuert. Siehe [Theme Settings](pdmpublisher-theme-settings.md).
+[Supportticket erstellen](https://support.bluebyte.biz/). Geben Sie die Version der Aufgabe, den Quelldateityp und alle Fehlermeldungen im Ticket an.
 
-<a id="support"></a>
-## Unterstützung
-Für zusätzlichen Support kontaktieren Sie uns bitte über die [Kontakt](https://bluebyte.biz/contact/) Seite oder über unsere Support-E-Mail support@bluebytesystemsinc.zohodesk.com.
-
-> [!NOTE]
-> Bevor Sie sich melden, empfehlen wir Ihnen dringend, den Inhalt dieser Seite zu lesen. Wir haben diese Hilfethemen zusammengestellt, um auf die häufig gestellten Fragen unserer Kunden zu antworten.
+[Support per Mail](mailto:support@bluebytesystemsinc.zohodesk.com) · [Fehlerbehebung und FAQ](pdmpublisherfaq.md)

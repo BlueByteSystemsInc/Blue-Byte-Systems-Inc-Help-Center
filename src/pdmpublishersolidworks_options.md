@@ -1,7 +1,7 @@
 ---
 title: Publish Settings | PDMPublisher for SOLIDWORKS
 description: Find the focused documentation for every PDMPublisher for SOLIDWORKS output and processing option.
-ms.date: 09/16/2026
+ms.date: 12/18/2026
 ms.topic: how-to
 ---
 
@@ -17,6 +17,8 @@ Scroll down to configure PDF merging, table-of-content columns, bookmarks, annot
 
 ## Controls on the Publish Page
 
+If your version shows a circular **?** beside a section heading, click it to open help for that section.
+
 | Section | Control | Purpose |
 | --- | --- | --- |
 | Output | **Export location** | Builds the destination folder from literal text and placeholders. **Browse** selects a folder. |
@@ -27,7 +29,7 @@ Scroll down to configure PDF merging, table-of-content columns, bookmarks, annot
 | Output | **Show dialog before processing** | Displays the Publish dialog so the user can review the active profile before the job starts. |
 | Output | **Open export location on completion** | Opens the destination folder after a successful job. |
 | Drawing sheets | **Sheets to export** | Chooses all sheets or another supported sheet-selection mode. |
-| Drawing sheets | **Sheet name** | Filters drawing sheets by an evaluated name pattern. |
+| Drawing sheets | **Sheet name pattern** | [Include or exclude drawing sheets by name](pdmpublisher-options/sheet-name-pattern.md). |
 | Export | **Export references to file formats individually** | Publishes supported assembly references as separate output files. |
 | Export | **Ignore sub-assembly children when condition checks fail** | Stops traversal below a subassembly that does not satisfy its conditions. |
 | Export | **Convert multiple configurations** | Publishes selected configurations separately. **Configuration filter** controls inclusion. |
@@ -48,7 +50,7 @@ Use the focused pages beneath **Publishing** in the TOC:
 | Assembly and references | [Export References Individually](pdmpublisher-options/export-references-individually.md) and [Ignore Sub-Assembly Children](pdmpublisher-options/ignore-sub-assembly-children-when-condition-checks-fail.md) |
 | Configurations | [Convert Multiple Configurations](pdmpublisher-options/convert-multiple-configurations.md) |
 | Drawing sheets and PDFs | [Sheets to Export](pdmpublisher-options/sheets-to-export.md), [Sheet Name Pattern](pdmpublisher-options/sheet-name-pattern.md), [Merge Exported PDFs](pdmpublisher-options/merge-exported-pdfs.md), [Table of Content](pdmpublisher-options/add-table-of-content-to-merged-pdf.md), [Table Columns](pdmpublisher-options/table-columns.md), and [PDF Bookmarks](pdmpublisher-options/pdf-bookmarks.md) |
-| Manufacturing outputs | [Sheet Metal Flat Pattern DXF](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) and [Split Bodies](pdmpublisher-options/split-bodies.md) |
+| Manufacturing outputs | [Sheet metal DXF](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md#solidworks-desktop) and [Split Bodies](pdmpublisher-options/split-bodies.md) |
 | Execution | [Run a Publish Job](pdmpublishersolidworks-publish.md) and [Publishing Workflow and Results](pdmpublishersolidworks_workflow.md) |
 
 > [!NOTE]

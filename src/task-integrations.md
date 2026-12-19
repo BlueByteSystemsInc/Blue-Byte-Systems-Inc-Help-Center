@@ -1,7 +1,7 @@
 ---
 title: Integrations Task Page | PDMPublisher | SOLIDWORKS PDM
 description: Run a configured ERP connector after a successful PDMPublisher PDM Task publish job.
-ms.date: 10/12/2026
+ms.date: 11/11/2026
 ms.topic: how-to
 ---
 
@@ -16,9 +16,9 @@ Use **Integrations** to push published document items and selected PDM variables
 
 ## Configure a Connection
 
-1. Install a supported ERP connector and its matching `PDMPublisher.ERPExtension.dll` dependencies in a stable local folder on every task host.
-2. Open the task in SOLIDWORKS PDM Administration and select **Integrations**.
-3. Select **Add connection...**, then choose the connector DLL.
+1. Open the task in SOLIDWORKS PDM Administration and select Integrations.
+2. Select PDM connector catalog, choose a connector, and select Download and use.
+3. For a manually supplied connector, select Add connection and choose its ZIP or DLL instead.
 4. Enter a connection name and configure the connector's server, credentials, and property mappings.
 5. Select **Test connection**. A successful test verifies connectivity but does not publish ERP data.
 6. Configure the same connection name under the Windows account that runs the task on every task host.
@@ -26,6 +26,14 @@ Use **Integrations** to push published document items and selected PDM variables
 8. Select whether an integration error should mark the PDM task as failed, then save the task.
 
 Connections are encrypted for the current Windows user and stored locally under `%LOCALAPPDATA%\Blue Byte Systems Inc\PDMPublisher\TaskConnections`. Credentials are not included when task settings or profiles are exported.
+
+## Connector downloads
+
+The catalog lists connectors intended for the PDM task. The selected version, download address and checksum are saved with the task. Each task host downloads and verifies that package when needed, then reuses its local copy. Updating the catalog does not change an existing task's selected version; select the replacement package to update it.
+
+Packages are stored under `%LOCALAPPDATA%\Blue Byte Systems Inc\PDMPublisher\TaskConnections\Connectors`. Downloads require HTTPS access to pdmpublisher.com. Credentials are separate: configure the same connection name under the Windows execution account on every host. Task profiles do not transfer passwords.
+
+The task log records connector download, selected version, connection and processing steps supplied by the connector, followed by the result. Configured secrets are removed from connector messages.
 
 ## Settings
 
@@ -53,7 +61,7 @@ The PDM Task integration does not currently support thumbnail uploads, generated
 | Message or symptom | Check |
 | --- | --- |
 | Connection is unavailable | Sign in as the task execution account and configure the same connection name on that host. |
-| Connector DLL is missing | Restore the connector, ERP contract DLL, and its dependencies at the saved path. |
+| Connector DLL is missing | For a catalog connector, check download access and package verification. For a manual connector, restore its DLL and dependencies at the saved path. The task supplies the ERP contract. |
 | Integration was skipped | Review the publish result first; integration does not run after publishing failures. |
 | Push failed after files were created | Review the connector and ERP system before retrying. The first attempt may have made partial ERP changes. |
 | No attachment was found | Confirm that the required extension was selected and successfully published for every item. |

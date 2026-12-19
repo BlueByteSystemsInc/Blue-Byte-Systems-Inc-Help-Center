@@ -1,7 +1,7 @@
 ---
 title: File Formats | PDMPublisher Options
 description: Select the file formats exported by the PDMPublisher PDM task or SOLIDWORKS add-in.
-ms.date: 10/08/2026
+ms.date: 12/15/2026
 ms.topic: reference
 ---
 
@@ -9,7 +9,9 @@ ms.topic: reference
 
 ![File Formats setting in PDMPublisher for SOLIDWORKS](/images/pdmpublisher/solidworks/settings-publish-20261007.png)
 
-Selects the output formats created during publishing. Both products can generate multiple formats in one job.
+Select the output formats to create during publishing. Both products can generate multiple formats in one job.
+
+For SOLIDWORKS sheet metal parts in a PDM task, use [Sheet Metal Settings](export-sheet-metal-flat-pattern-dxf.md) to choose DXF or DWG and the geometry to include.
 
 > [!NOTE]
 > This setting is shared by the **PDM task** and **SOLIDWORKS add-in**. The task can process selected PDM files, including supported Office documents. The add-in exports the SOLIDWORKS document currently open and its resolved references.
@@ -20,7 +22,11 @@ Selects the output formats created during publishing. Both products can generate
 
 Select one or more formats using the dropdown checkboxes. Each entry shows its name, extension, and icon.
 
-## Supported Outputs
+## Inventor outputs in the PDM task
+
+IPT parts, IAM assemblies and IDW or Inventor DWG drawings use the Inventor installation on the task host. Outputs depend on the document type and installed translators. See [Inventor output formats and settings](../pdmpublisher-inventor.md#output-formats), including native files, assembly packages, images, STEP, drawing PDF and sheet metal DXF.
+
+## SOLIDWORKS Outputs
 
 | Group | Formats |
 | --- | --- |
@@ -45,4 +51,4 @@ For a part or assembly, PDF output uses its associated drawing. The task first l
 For a task launched on a drawing, choose its outputs under **File Formats**. Choose outputs for its referenced model separately under [Referenced model formats](../options.md#export-referenced-models-from-drawings).
 
 
-In PDM task build **20261130 and later**, drawing references are resolved and selected sheets rebuilt before either PDF method. See [Drawing preparation before PDF output](use-microsoft-print-to-pdf.md#drawing-preparation-before-pdf-output).
+The task resolves drawing references and rebuilds selected sheets before either PDF export method. See [Drawing preparation before PDF output](use-microsoft-print-to-pdf.md#drawing-preparation-before-pdf-output).

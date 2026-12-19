@@ -1,13 +1,96 @@
 ---
 title: PDM Task Release Notes | PDMPublisher
 description: Release history for the PDMPublisher PDM Task.
-ms.date: 12/12/2026
+ms.date: 12/19/2026
 ms.topic: reference
 ---
 
 # PDM Task Release Notes
 
 For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidworks-release-notes.md).
+
+## 2026.11.55
+
+* [Use placeholders such as Vault root folder in the sheet metal mapping file path](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md).
+
+## 2026.11.54
+
+[Download the CEX for manual installation](https://docs.bluebyte.biz/downloads/PDMPublisher.cex?release=20261154)
+
+* [Export sheet metal flat patterns, faces and model views](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) to DXF or DWG.
+* Choose DXF to export just the outline or the inner cutouts, or to flip an axis.
+* Save each body or view in a separate file.
+* If SOLIDWORKS 2026 reports a DWG export failure, try DXF.
+
+## 2026.11.52
+
+* [Exclude drawing sheets by name](pdmpublisher-options/sheet-name-pattern.md#exclude-sheets-matching-name) or use wildcards to skip several sheets at once.
+* Click the **?** beside a [Publish settings section](options.md#sheet-selection) to open its help page.
+
+## 2026.11.51
+
+*Applies to the **PDM Task** (build 20261151). [Download the CEX for manual deployment](https://docs.bluebyte.biz/downloads/PDMPublisher.cex?release=20261151).*
+
+* [Update PDMPublisher](pdmpublisher-task-updater.md#install-an-update) from PDM Administration without losing your task settings.
+* Update notices appear when you launch a task and close after 20 seconds.
+* [Choose which users and groups receive notices](pdmpublisher-task-updater.md#choose-who-receives-notifications) or turn them off for yourself.
+* Red messages tell you when to close SOLIDWORKS, sign in or close the updater.
+
+## 2026.11.45
+
+*Applies to the **PDM Task** (build 20261145). [Download the CEX for manual deployment](https://docs.bluebyte.biz/downloads/PDMPublisher.cex?release=20261145).*
+
+* Fixed [Hide Task in File Explorer](pdmpublisher-options/hide-task-in-file-explorer.md) so saving the task removes its existing command from the Tasks menu.
+
+## 2026.11.44
+
+*Applies to the **PDM Task** (build 20261144). Use [PDMDeploy](pdmpublisher-task-updater.md) to install the supplied update package.*
+
+* Fixed an error that could prevent the file review window from opening before publishing.
+
+## 2026.11.43
+
+*Applies to the **PDM Task** (build 20261143); also included in version 20261144.*
+
+* Added Inventor model state filters and separate solid body exports.
+* Added publishing for Inventor DWG drawings.
+* Added Inventor drawing sheet selection, text notes, watermarks and QR images.
+* Added Inventor image size, PDF resolution and STEP format settings.
+* Added automatic sheet metal unfolding and native assembly packages with component files.
+* Added individual exports for Inventor assembly components and their associated drawings.
+
+[Publishing Inventor files](pdmpublisher-inventor.md)
+
+## 2026.11.42
+
+*Applies to the **PDM Task** (build 20261142); also included in version 20261144.*
+
+* Added publishing for Inventor IAM assemblies.
+
+## 2026.11.41
+
+*Applies to the **PDM Task** (build 20261141); also included in version 20261144.*
+
+* Added publishing for Inventor IDW drawings.
+
+## 2026.11.40
+
+*Applies to the **PDM Task** (build 20261140); also included in version 20261144.*
+
+* Added publishing for Inventor IPT parts using Inventor installed on the task host.
+
+## 2026.11.39
+
+*Applies to the **PDM Task** (build 20261139). [Download version 20261139 from the Download Center](https://u.pcloud.link/publink/show?code=kZJUQl5ZO9qruzc2wqROzHc3xCUpHyNRGqYX).*
+
+* Fixed connection errors when sharing or importing task settings using a PIN.
+
+## 2026.11.38
+
+*Applies to the **PDM Task** (build 20261138); also included in version 20261139.*
+
+* Added clearer error messages and suggested next steps when PIN sharing fails.
+* Added **Copy details** to help you send error information to support.
 
 ## 2026.11.37
 
@@ -44,7 +127,7 @@ For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidwo
 - Added **Restart PDM** and **Ignore** when task settings cannot load a required component.
 - Added **Send email** to prepare a support email with the error details attached as a text file.
 
-[Updating existing exports](pdmpublisher.md#updating-existing-exported-files)
+[Updating existing exports](pdmpublisher-options/filename.md#existing-files-in-pdm)
 
 ## 2026.11.33
 

@@ -64,6 +64,12 @@
       "_appFaviconPath": "https://pdmpublisher.com/help/images/bluebyte-mark.png",
       "_enableSearch": true,
       "_pdmpublisherOnly": true,
+      "_disableContribution": true,
+      "_trialTitle": "Essayez PDMPublisher PDM Task pendant 7 jours",
+      "_trialNote": "Utilisez une adresse professionnelle. Aucune carte de crédit ni aucun engagement requis.",
+      "_trialButton": "Demander un essai",
+      "_licenseButton": "Demander une licence PDMPublisher pour SOLIDWORKS",
+      "_helpTitle": "Centre d’aide PDMPublisher",
       "_lang": "fr-CA",
       "pdf": false
     }

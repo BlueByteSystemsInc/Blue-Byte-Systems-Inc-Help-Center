@@ -12,7 +12,7 @@ The official Microsoft Dynamics 365 Business Central connector synchronizes item
 The connector uses PDMPublisher's reviewed Push and Pull workflows. Push can create items and update mapped item fields. Pull previews proposed SOLIDWORKS property changes before the user applies them.
 
 > [!IMPORTANT]
-> **BOM synchronization is not available in this version.** The standard Business Central API v2.0 and the inspected published OData services do not expose an API for assembly or production BOM definitions. The available assembly-order APIs represent transactional documents, not item BOM master data. BOM support requires a Business Central AL API extension and additional connector support. The connector does not advertise `BomSync`, and it rejects an explicit BOM request before making any writes.
+> The connector does not support BOM synchronization. The standard Business Central API v2.0 and the inspected published OData services do not expose an API for assembly or production BOM definitions. The available assembly-order APIs represent transactional documents, not item BOM master data. BOM support requires a Business Central AL API extension and additional connector support. The connector does not advertise `BomSync`, and it rejects an explicit BOM request before making any writes.
 
 ## Supported environment
 

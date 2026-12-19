@@ -1,7 +1,7 @@
 ---
 title: Convert Multiple Configurations | PDMPublisher Options
 description: Export all part and assembly configurations.
-ms.date: 10/07/2026
+ms.date: 12/15/2026
 ms.topic: reference
 ---
 
@@ -49,3 +49,9 @@ Enter patterns in **Exclude Configurations** when matching configurations should
 
 > [!TIP]
 > If you want every model configuration converted to `STEP`, enable **Convert multiple configurations**, include `ConfigurationName` in the [filename pattern](filename.md), and exclude flat pattern configurations from the configuration filter. This avoids creating unwanted STEP files from sheet metal flat pattern configurations.
+
+## Inventor model states
+
+In the PDM task, **Export all configurations or model states** exports matching Inventor model states and adds their names to filenames; configuration include and exclude filters apply to state names.
+
+See [Publish Inventor Files](../pdmpublisher-inventor.md).

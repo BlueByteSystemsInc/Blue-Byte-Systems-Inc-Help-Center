@@ -54,7 +54,7 @@ Wählen Sie **Pop out...**, um die vollständige Seite in einem separaten, grö�
 | Bitten Sie den Benutzer, die Konfiguration beim Start auszuwählen | Fordert den Benutzer zur Konfiguration auf, wenn die Aufgabe gestartet wird. | [Offen](pdmpublisher-options/ask-user-to-select-configuration-on-startup.md) |
 | Bitten Sie den Benutzer, Dateien zum Starten von Aufgaben anzugeben | Fordert den Benutzer auf, Dateien, Referenzen und Formate beim Start auszuwählen. | [Offen](pdmpublisher-options/ask-user-to-specify-files-on-task-launch.md) |
 | Archivieren Sie alle exportierten Dokumente (.zip) | Erstellt ein ZIP-Paket, das die exportierten Dateien enthält. | [Offen](pdmpublisher-options/archive-all-exported-documents.md) |
-| Exportieren Sie Blechteile auf 1:1 flaches Muster DXF | Exportiert flache Blechmuster als 1:1 DXF-Dateien. | [Offen](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) |
+| Blechteile als DXF oder DWG exportieren | Wählen Sie eine Abwicklung, eine Fläche, Konturen oder Ansichten. | [Offen](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) |
 | Gespaltene Körper | Speichert Mehrkörperteile als separate Körperdateien. | [Offen](pdmpublisher-options/split-bodies.md) |
 | Verwenden Sie Microsoft Print To PDF, um PDFs zu speichern | Verwendet den Druckerpfad Windows PDF für die Erstellung von PDF. | [Offen](pdmpublisher-options/use-microsoft-print-to-pdf.md) |
 

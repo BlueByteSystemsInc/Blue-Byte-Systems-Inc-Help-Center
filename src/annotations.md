@@ -22,3 +22,7 @@ Select a note to show its properties sidebar. Click empty space to hide the side
 Property placeholders are evaluated when publishing. The QR preview encodes the template text; the exported QR code encodes the evaluated value.
 
 The task preview uses an A4 sheet. PDM variables and [SQL placeholders](pdmpublisher-annotations/sql-query-placeholders.md) are evaluated in the task's file context. Confirm the editor and save the task to keep your changes.
+
+## Inventor drawings
+
+For IDW and Inventor DWG drawings, the PDM task applies enabled text notes, watermarks and QR images using the annotation settings and placeholders. Additions are discarded from the source after export. See [Publish Inventor Files](pdmpublisher-inventor.md#drawings-and-annotations).

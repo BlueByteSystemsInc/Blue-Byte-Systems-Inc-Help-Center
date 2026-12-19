@@ -1,7 +1,7 @@
 ---
 title: Options | PDMPublisher | SOLIDWORKS PDM
 description: Short reference for every PDMPublisher task setup option available in SOLIDWORKS PDM Professional.
-ms.date: 11/10/2026
+ms.date: 12/18/2026
 ms.topic: conceptual
 ---
 
@@ -15,6 +15,49 @@ The **Options** task page controls where PDMPublisher writes exported files, whi
 ![PDM task Publish settings with the optional second export location](/images/pdmpublisher/screenshots/task-publish-output.png)
 
 Use **Pop out...** for a resizable editor. Counts beside settings show how many items are configured.
+
+## Share task settings using a PIN
+
+Use **Export PIN...** and **Import PIN...** to copy PDMPublisher settings between tasks without manually transferring a settings file. Both operations require an internet connection.
+
+### Export a PIN
+
+1. Open the source task in SOLIDWORKS PDM Administration and select **Publish**.
+2. Click the arrow beside **Export...**, then select **Export PIN...**.
+
+![Export menu with Export PIN selected](../images/pdmpublisher/screenshots/task-export-pin-menu.png)
+
+3. Wait for the settings to upload. The **Task settings PIN** dialog displays a six digit PIN.
+4. Select and copy the PIN, then click **OK** to close the dialog. Share the PIN with the person who will import the settings.
+
+![Task settings PIN dialog displaying an example PIN](../images/pdmpublisher/screenshots/task-export-pin-dialog.png)
+
+The PIN shown above is an example. Generate a new PIN for your own settings. PINs expire according to the sharing service's retention settings. Anyone with a valid PIN can download its settings, so share it only with the intended recipient.
+
+### Import a PIN
+
+1. Open the destination task in SOLIDWORKS PDM Administration and select **Publish**.
+2. Click the arrow beside **Import...**, then select **Import PIN...**.
+3. Enter the PIN in **Import task settings PIN** and click **OK**.
+
+![Import task settings PIN dialog](../images/pdmpublisher/screenshots/task-import-pin-dialog.png)
+
+4. Review the imported settings, especially output folders, filenames, file formats, scheduled files, and integrations.
+5. Click **OK** in the task properties window to save the task.
+
+Import replaces the PDMPublisher settings in the open editor. Export the destination task's current settings first if you want a backup. The bundle includes publishing options, annotations, conditions, scheduled items, and integration settings. It does not transfer PDM's execution method, scheduling, permissions, or notification pages. Connector credentials and connector DLLs are not transferred; configure the required connections on the destination task host.
+
+These PINs contain PDM task settings. Import them into the PDM task editor. Scheduled file paths must resolve in the destination vault.
+
+### If sharing fails
+
+The error dialog identifies the operation and stage, explains the issue, and provides technical details. Use **Copy details** when contacting support. For a transfer without the online service, use **Export profile...** and **Import profile...** to save and open a settings file.
+
+## Inventor publishing
+
+The PDM task supports IPT parts, IAM assemblies, and IDW or Inventor DWG drawings. Enable the required inputs under **Run this task on these file types** and install Inventor on the task host.
+
+The **Inventor** section controls image width and height, PDF resolution, STEP protocol, automatic flat pattern creation and component packaging for native assemblies. See [Publish Inventor Files](pdmpublisher-inventor.md) for setup, defaults, supported outputs, model states, drawing sheets and annotations.
 
 ## Recommended First Setup
 
@@ -46,11 +89,11 @@ Review these settings before saving a new task:
 |---|---|---|
 | Export affected document | Exports the top-level file that triggered the task. | [Open](pdmpublisher-options/export-active-document.md) |
 | Export references to file formats individually | Exports referenced documents as separate output files. | [Open](pdmpublisher-options/export-references-individually.md) |
-| Convert multiple configurations | Processes every part and assembly configuration instead of only one configuration. | [Open](pdmpublisher-options/convert-multiple-configurations.md) |
+| Export all configurations or model states | Processes matching SOLIDWORKS configurations or Inventor model states. | [Open](pdmpublisher-options/convert-multiple-configurations.md) |
 | Ask user to select configuration on startup | Lets the user select configurations from each input part and assembly before publishing. | [Open](pdmpublisher-options/ask-user-to-select-configuration-on-startup.md) |
-| Ask user to specify files on task launch | Prompts the user to choose files, references, and formats at launch. | [Open](pdmpublisher-options/ask-user-to-specify-files-on-task-launch.md) |
+| Review files before publishing on task launch | Prompts the user to choose files, references, and formats at launch. | [Open](pdmpublisher-options/ask-user-to-specify-files-on-task-launch.md) |
 | Archive all exported documents (.zip) | Creates a ZIP package containing the exported files. | [Open](pdmpublisher-options/archive-all-exported-documents.md) |
-| Export sheet metal parts to 1:1 flat pattern DXF | Exports sheet metal flat patterns as 1:1 DXF files. | [Open](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) |
+| Export sheet metal parts to DXF or DWG | Choose a flat pattern, a planar face, selected contours or model views. | [Open](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) |
 | Split Bodies | Saves multi-body parts as separate body files. | [Open](pdmpublisher-options/split-bodies.md) |
 | Use Microsoft Print To PDF to save PDFs | Uses the Windows PDF printer path for PDF creation. | [Open](pdmpublisher-options/use-microsoft-print-to-pdf.md) |
 
@@ -76,7 +119,7 @@ Enable **Export referenced models from drawings**, then choose **Referenced mode
 | File Formats: PDF | Drawing PDF |
 | Referenced model formats: HTML, STEP, PNG | Model HTML, STEP and PNG |
 
-Unsupported formats are skipped. Flat-pattern DXF uses its separate setting and can run with an empty model-format selection.
+The task skips unsupported formats. You can use [sheet metal export](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md) without selecting a model format.
 
 The task prefers the drawing view's configuration, then the PDM reference configuration. Blank values and `@` resolve to **Default**, or the first real model configuration. A missing named configuration is reported. Repeated views of the same model/configuration export once per drawing; components inside a referenced assembly are not recursively exported.
 
@@ -84,10 +127,12 @@ Outputs use the drawing's folder rules and the model's filename template. Includ
 
 ### Sheet selection
 
+Click the circular ? beside a Publish section to open its help page. Under Drawing Sheets, choose Exclude sheets matching name to omit covers or internal notes. [See pattern examples](pdmpublisher-options/sheet-name-pattern.md#exclude-sheets-matching-name).
+
 | Setting | Summary | Details |
 |---|---|---|
-| Sheets to export | Choose all drawing sheets or only sheets matching a pattern. | [Open](pdmpublisher-options/sheets-to-export.md) |
-| Sheet name pattern | Wildcard pattern used when exporting matching sheets only. | [Open](pdmpublisher-options/sheet-name-pattern.md) |
+| Sheets to export | Choose all drawing sheets, include matching sheets or exclude matching sheets. | [Open](pdmpublisher-options/sheets-to-export.md) |
+| Sheet name pattern | Use a name or wildcard pattern to include or exclude sheets. | [Open](pdmpublisher-options/sheet-name-pattern.md) |
 
 ## PDM and SOLIDWORKS
 
@@ -97,7 +142,7 @@ Outputs use the drawing's folder rules and the model's filename template. Includ
 | Quick view mode (Drawings Only) | Opens drawings in quick view mode where supported. | [Open](pdmpublisher-options/quick-view-mode.md) |
 | Use search to locate drawings | Uses PDM search behavior when drawings are not beside the model. | [Open](pdmpublisher-options/use-pdm-search-to-locate-drawings.md) |
 | Use this version of SOLIDWORKS | Selects which installed SOLIDWORKS version should run the task. | [Open](pdmpublisher-options/use-this-version-of-solidworks.md) |
-| Hide Task in File Explorer | Hides the task command from the PDM File Explorer right-click menu. | [Open](pdmpublisher-options/hide-task-in-file-explorer.md) |
+| Hide Task in File Explorer | Select to remove the command from the File Explorer Tasks menu, or clear to restore it, then save the task. | [Open](pdmpublisher-options/hide-task-in-file-explorer.md) |
 
 ## BOM, Activity Logs, and Advanced
 
@@ -171,6 +216,8 @@ Choose **Reference settings…** beside the checkbox. The count shows how many o
 | Ignore part dependencies | Check the parent `.SLDPRT` without independently checking or replacing its file dependencies, regardless of extension (including STEP). Assembly and drawing references still follow normal checks. |
 
 Unchecking either **Ignore** option enables independent checks for those references. If a reference cannot be verified, it is omitted and the reason is logged. PDM reference types determine embedded content; names such as `Sheet<1>` do not.
+
+<a id="references-that-cannot-be-cached"></a>
 
 ### Reference failures and omissions
 
