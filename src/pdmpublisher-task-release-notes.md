@@ -11,7 +11,7 @@ For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidwo
 
 ## 2026.11.55
 
-* [Use placeholders such as Vault root folder in the sheet metal mapping file path](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md).
+* [Use placeholders such as Vault root folder in the sheet metal mapping file path](pdmpublisher-options/sheet-metal-custom-mapping-file.md).
 
 ## 2026.11.54
 
@@ -483,5 +483,3 @@ Unavailable or blocked checks report **Could not verify** with the reason instea
 *Applies to the **PDM Task***
 
 - Added a new **Flat Pattern export setting** that removes the **outside diameter of countersink holes** when exporting **DXF flat patterns**: This helps produce cleaner DXFs for downstream manufacturing by excluding countersink outer geometry while preserving required cut profiles.
-
-

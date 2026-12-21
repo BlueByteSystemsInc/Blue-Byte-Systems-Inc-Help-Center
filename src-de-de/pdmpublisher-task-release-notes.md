@@ -7,7 +7,7 @@ description: Exportieren Sie Abwicklungen, Flächen und Modellansichten von Blec
 
 ## 2026.11.55
 
-* [Verwenden Sie Platzhalter wie Vault root folder im Pfad zur Zuordnungsdatei für den Blechexport](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md).
+* [Verwenden Sie Platzhalter wie Vault root folder im Pfad zur Zuordnungsdatei für den Blechexport](pdmpublisher-options/sheet-metal-custom-mapping-file.md).
 
 ## 2026.11.54
 

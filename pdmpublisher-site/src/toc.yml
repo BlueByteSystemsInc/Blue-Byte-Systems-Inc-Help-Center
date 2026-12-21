@@ -105,8 +105,21 @@
         href: ../../src/pdmpublisher-options/use-pdm-search-to-locate-drawings.md
     - name: PDM · Manufacturing Outputs
       items:
-      - name: Sheet Metal Export Settings
+      - name: Sheet Metal Settings
         href: ../../src/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
+        items:
+        - name: Flat pattern
+          href: ../../src/pdmpublisher-options/sheet-metal-flat-pattern.md
+        - name: Face
+          href: ../../src/pdmpublisher-options/sheet-metal-face.md
+        - name: Loops
+          href: ../../src/pdmpublisher-options/sheet-metal-loops.md
+        - name: Model views
+          href: ../../src/pdmpublisher-options/sheet-metal-model-views.md
+        - name: Advanced settings
+          href: ../../src/pdmpublisher-options/sheet-metal-advanced-settings.md
+        - name: Custom mapping file
+          href: ../../src/pdmpublisher-options/sheet-metal-custom-mapping-file.md
       - name: Split Bodies
         href: ../../src/pdmpublisher-options/split-bodies.md
     - name: Activity Logs
@@ -288,8 +301,21 @@
           href: ../../src/pdmpublisher-options/sheet-name-pattern.md
     - name: SOLIDWORKS · Manufacturing Outputs
       items:
-      - name: Sheet Metal Export Settings
+      - name: Sheet Metal Settings
         href: ../../src/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
+        items:
+        - name: Flat pattern
+          href: ../../src/pdmpublisher-options/sheet-metal-flat-pattern.md
+        - name: Face
+          href: ../../src/pdmpublisher-options/sheet-metal-face.md
+        - name: Loops
+          href: ../../src/pdmpublisher-options/sheet-metal-loops.md
+        - name: Model views
+          href: ../../src/pdmpublisher-options/sheet-metal-model-views.md
+        - name: Advanced settings
+          href: ../../src/pdmpublisher-options/sheet-metal-advanced-settings.md
+        - name: Custom mapping file
+          href: ../../src/pdmpublisher-options/sheet-metal-custom-mapping-file.md
       - name: Split Bodies
         href: ../../src/pdmpublisher-options/split-bodies.md
     - name: Annotations

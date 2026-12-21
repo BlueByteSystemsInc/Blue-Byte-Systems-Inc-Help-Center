@@ -148,8 +148,21 @@
         - name: Manufacturing Outputs
           expanded: true
           items:
-          - name: Sheet Metal Export Settings
+          - name: Sheet Metal Settings
             href: pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
+            items:
+            - name: Flat pattern
+              href: pdmpublisher-options/sheet-metal-flat-pattern.md
+            - name: Face
+              href: pdmpublisher-options/sheet-metal-face.md
+            - name: Loops
+              href: pdmpublisher-options/sheet-metal-loops.md
+            - name: Model views
+              href: pdmpublisher-options/sheet-metal-model-views.md
+            - name: Advanced settings
+              href: pdmpublisher-options/sheet-metal-advanced-settings.md
+            - name: Custom mapping file
+              href: pdmpublisher-options/sheet-metal-custom-mapping-file.md
           - name: Split Bodies
             href: pdmpublisher-options/split-bodies.md
         - name: Annotations
@@ -319,8 +332,21 @@
         - name: Manufacturing Outputs
           expanded: true
           items:
-          - name: Sheet Metal Export Settings
+          - name: Sheet Metal Settings
             href: pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
+            items:
+            - name: Flat pattern
+              href: pdmpublisher-options/sheet-metal-flat-pattern.md
+            - name: Face
+              href: pdmpublisher-options/sheet-metal-face.md
+            - name: Loops
+              href: pdmpublisher-options/sheet-metal-loops.md
+            - name: Model views
+              href: pdmpublisher-options/sheet-metal-model-views.md
+            - name: Advanced settings
+              href: pdmpublisher-options/sheet-metal-advanced-settings.md
+            - name: Custom mapping file
+              href: pdmpublisher-options/sheet-metal-custom-mapping-file.md
           - name: Split Bodies
             href: pdmpublisher-options/split-bodies.md
         - name: Activity Logs
@@ -421,5 +447,3 @@
 - name: Deployment FAQs
 - name: Downloads Troubleshooting
   href: pdmqa.md
- 
-

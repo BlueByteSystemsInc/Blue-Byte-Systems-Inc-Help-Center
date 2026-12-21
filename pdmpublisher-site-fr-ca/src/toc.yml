@@ -101,8 +101,21 @@
         href: ../../src-fr-ca/pdmpublisher-options/use-pdm-search-to-locate-drawings.md
     - name: PDM · Production manufacturière
       items:
-      - name: Paramètres d’exportation de tôlerie
+      - name: Paramètres de tôlerie
         href: ../../src-fr-ca/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
+        items:
+        - name: Mise à plat
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-flat-pattern.md
+        - name: Face
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-face.md
+        - name: Contours
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-loops.md
+        - name: Vues du modèle
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-model-views.md
+        - name: Paramètres avancés
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-advanced-settings.md
+        - name: Fichier de mappage personnalisé
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-custom-mapping-file.md
       - name: Corps divisés
         href: ../../src-fr-ca/pdmpublisher-options/split-bodies.md
     - name: Registres d'activités
@@ -286,8 +299,21 @@
           href: ../../src-fr-ca/pdmpublisher-options/sheet-name-pattern.md
     - name: SOLIDWORKS · Production manufacturière
       items:
-      - name: Paramètres d’exportation de tôlerie
+      - name: Paramètres de tôlerie
         href: ../../src-fr-ca/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
+        items:
+        - name: Mise à plat
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-flat-pattern.md
+        - name: Face
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-face.md
+        - name: Contours
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-loops.md
+        - name: Vues du modèle
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-model-views.md
+        - name: Paramètres avancés
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-advanced-settings.md
+        - name: Fichier de mappage personnalisé
+          href: ../../src-fr-ca/pdmpublisher-options/sheet-metal-custom-mapping-file.md
       - name: Corps divisés
         href: ../../src-fr-ca/pdmpublisher-options/split-bodies.md
     - name: Annotations

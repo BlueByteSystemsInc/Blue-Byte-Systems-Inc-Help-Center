@@ -7,7 +7,7 @@ description: Exportez les mises à plat, les faces et les vues de pièces de tô
 
 ## 2026.11.55
 
-* [Utilisez Vault root folder ou un autre paramètre dans le chemin du fichier de mappage de tôlerie](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md).
+* [Utilisez Vault root folder ou un autre paramètre dans le chemin du fichier de mappage de tôlerie](pdmpublisher-options/sheet-metal-custom-mapping-file.md).
 
 ## 2026.11.54
 

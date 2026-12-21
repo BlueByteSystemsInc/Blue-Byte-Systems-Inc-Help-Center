@@ -101,8 +101,21 @@
         href: ../../src-pt-br/pdmpublisher-options/use-pdm-search-to-locate-drawings.md
     - name: PDM · Produção
       items:
-      - name: Configurações de exportação de chapa metálica
+      - name: Configurações de chapa metálica
         href: ../../src-pt-br/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
+        items:
+        - name: Planificação
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-flat-pattern.md
+        - name: Face
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-face.md
+        - name: Contornos
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-loops.md
+        - name: Vistas do modelo
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-model-views.md
+        - name: Configurações avançadas
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-advanced-settings.md
+        - name: Arquivo de mapeamento personalizado
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-custom-mapping-file.md
       - name: Dividir os Corpos
         href: ../../src-pt-br/pdmpublisher-options/split-bodies.md
     - name: Registos de Actividade
@@ -275,8 +288,21 @@
           href: ../../src-pt-br/pdmpublisher-options/sheet-name-pattern.md
     - name: SOLIDWORKS · Produção
       items:
-      - name: Configurações de exportação de chapa metálica
+      - name: Configurações de chapa metálica
         href: ../../src-pt-br/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
+        items:
+        - name: Planificação
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-flat-pattern.md
+        - name: Face
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-face.md
+        - name: Contornos
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-loops.md
+        - name: Vistas do modelo
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-model-views.md
+        - name: Configurações avançadas
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-advanced-settings.md
+        - name: Arquivo de mapeamento personalizado
+          href: ../../src-pt-br/pdmpublisher-options/sheet-metal-custom-mapping-file.md
       - name: Dividir os Corpos
         href: ../../src-pt-br/pdmpublisher-options/split-bodies.md
     - name: Anotações

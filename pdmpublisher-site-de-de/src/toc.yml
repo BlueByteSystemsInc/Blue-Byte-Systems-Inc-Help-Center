@@ -101,8 +101,21 @@
         href: ../../src-de-de/pdmpublisher-options/use-pdm-search-to-locate-drawings.md
     - name: PDM · Herstellungsoutputs
       items:
-      - name: Einstellungen für den Blechexport
+      - name: Blecheinstellungen
         href: ../../src-de-de/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
+        items:
+        - name: Abwicklung
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-flat-pattern.md
+        - name: Fläche
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-face.md
+        - name: Konturen
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-loops.md
+        - name: Modellansichten
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-model-views.md
+        - name: Erweiterte Einstellungen
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-advanced-settings.md
+        - name: Eigene Zuordnungsdatei
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-custom-mapping-file.md
       - name: Gespaltene Körper
         href: ../../src-de-de/pdmpublisher-options/split-bodies.md
     - name: Tätigkeitsprotokolle
@@ -275,8 +288,21 @@
           href: ../../src-de-de/pdmpublisher-options/sheet-name-pattern.md
     - name: SOLIDWORKS · Herstellungsoutputs
       items:
-      - name: Einstellungen für den Blechexport
+      - name: Blecheinstellungen
         href: ../../src-de-de/pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md
+        items:
+        - name: Abwicklung
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-flat-pattern.md
+        - name: Fläche
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-face.md
+        - name: Konturen
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-loops.md
+        - name: Modellansichten
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-model-views.md
+        - name: Erweiterte Einstellungen
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-advanced-settings.md
+        - name: Eigene Zuordnungsdatei
+          href: ../../src-de-de/pdmpublisher-options/sheet-metal-custom-mapping-file.md
       - name: Gespaltene Körper
         href: ../../src-de-de/pdmpublisher-options/split-bodies.md
     - name: Anmerkungen

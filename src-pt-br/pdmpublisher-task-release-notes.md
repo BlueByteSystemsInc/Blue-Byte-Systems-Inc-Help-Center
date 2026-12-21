@@ -7,7 +7,7 @@ description: Exporte planificações, faces e vistas de peças de chapa metálic
 
 ## 2026.11.55
 
-* [Use marcadores como Vault root folder no caminho do arquivo de mapeamento de chapa metálica](pdmpublisher-options/export-sheet-metal-flat-pattern-dxf.md).
+* [Use marcadores como Vault root folder no caminho do arquivo de mapeamento de chapa metálica](pdmpublisher-options/sheet-metal-custom-mapping-file.md).
 
 ## 2026.11.54
 
