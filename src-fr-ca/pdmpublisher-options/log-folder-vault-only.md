@@ -25,3 +25,5 @@ Créez ce dossier manuellement avant d'utiliser la tâche.
 > Le dossier doit être à l'intérieur du coffre-fort et ne doit pas se terminer par une rétro-slash.
 >
 > L'utilisateur exécutant la tâche, ou le compte hôte de la tâche utilisé pour exécuter la tâche, doit avoir la permission du complémenter des fichiers journaux à ce dossier.
+
+Si File Activity Logs est activé, [Assistant](../pdmpublisher-assistant.md) vérifie si le compte d’exécution peut ajouter des fichiers au dossier des journaux du coffre. Pour un dossier local ou réseau, vérifiez les droits Windows sur le poste d’exécution.

@@ -5,6 +5,11 @@ description: Exportieren Sie Abwicklungen, Flächen und Modellansichten von Blec
 
 # Versionshinweise · PDMPublisher PDM Task
 
+## 2026.11.56 (Vorschau)
+
+* Mit [Assistant](pdmpublisher-assistant.md) prüfen Sie Einstellungen und Dateizugriff vor der Veröffentlichung.
+* Öffnen Sie ein Ergebnis für weitere Hinweise oder korrigieren Sie mit Fix die Einstellungen für PDF und Abwicklung.
+
 ## 2026.11.55
 
 * [Verwenden Sie Platzhalter wie Vault root folder im Pfad zur Zuordnungsdatei für den Blechexport](pdmpublisher-options/sheet-metal-custom-mapping-file.md).

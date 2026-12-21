@@ -35,8 +35,9 @@ Après avoir ajouté PDMPublisher au coffre, cliquez sur PDMPublisher avec le bo
 
 1. Ouvrez le coffre dans Administration PDM. Cliquez sur Tâches avec le bouton droit et choisissez Nouvelle tâche.
 2. Nommez la tâche, choisissez PDMPublisher et sélectionnez les postes autorisés à l’exécuter.
-3. Dans Publish, choisissez les types de fichiers sources, les formats de sortie, le dossier et le nom de fichier. Pour les assemblages, vérifiez le modèle de mise en plan.
-4. Enregistrez la tâche et testez un fichier. Vérifiez le résultat avant de planifier la publication.
+3. Dans Publish, choisissez les types de fichiers sources, les formats de sortie, le dossier et le nom de fichier. Pour les assemblages, vérifiez la disposition de la nomenclature.
+4. Vérifiez la tâche avec [Assistant](pdmpublisher-assistant.md) avant de l’enregistrer.
+5. Enregistrez la tâche et testez un fichier. Vérifiez le résultat avant de planifier la publication.
 
 [Autres formats](propertiespagepdmpublisher.md) · [Paramètres de publication dans Administration PDM](options.md)
 

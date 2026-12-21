@@ -5,6 +5,11 @@ description: Exporte planificações, faces e vistas de peças de chapa metálic
 
 # Notas de versão · PDMPublisher PDM Task
 
+## 2026.11.56 (Prévia)
+
+* Use o [Assistant](pdmpublisher-assistant.md) para verificar as configurações e o acesso aos arquivos antes de publicar.
+* Selecione um resultado para ver a explicação ou use Fix para corrigir as opções de PDF e planificação.
+
 ## 2026.11.55
 
 * [Use marcadores como Vault root folder no caminho do arquivo de mapeamento de chapa metálica](pdmpublisher-options/sheet-metal-custom-mapping-file.md).

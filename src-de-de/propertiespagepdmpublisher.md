@@ -71,7 +71,9 @@ Scheduling ist das eigene Scheduling-Framework von SOLIDWORKS PDM. Es kontrollie
 
 9. Überprüfen Sie die unten aufgeführten PDMPublisher-Setup-Seiten.
 
-10. Klicken Sie auf **OK**, um die Aufgabe zu speichern.
+10. Prüfen Sie die Aufgabe vor dem Speichern mit [Assistant](pdmpublisher-assistant.md).
+
+11. Klicken Sie auf **OK**, um die Aufgabe zu speichern.
 
 Die Aufgabe erscheint im Datei-Explorer unter **Tasks** im Rechtsklick-Menü.
 
@@ -92,6 +94,7 @@ Verwenden Sie diese Seiten, um zu konfigurieren, was PDMPublisher exportiert und
 | [Anmerkungen](annotations.md) | Fügen Sie Notizen oder Wasserzeichen hinzu, die festen Text, PDM-Variablen und SOLIDWORKS-Eigenschaften enthalten können. |
 | [Bedingungen](conditions.md) | Entscheiden Sie, welche referenzierten Dateien bei der Bearbeitung von Assemblys enthalten sein sollen. |
 | [Scheduled Items](scheduleditems.md) | Definieren Sie Dateien, die verarbeitet werden sollen, wenn die Aufgabe ohne ausgewählte Dateien ausgeführt wird. |
+| [Assistant](pdmpublisher-assistant.md) | Prüfen Sie vor der Veröffentlichung die Einstellungen und Zugriffsrechte. |
 | [Integrationen](task-integrations.md) | Überträgt optional veröffentlichte Artikel und zugeordnete PDM-Variablen an einen ERP-Connector. |
 
 <a id="options"></a>
@@ -120,6 +123,10 @@ Verwenden Sie Bedingungen, um zu steuern, welche referenzierten Dateien beim Ver
 
 ![PDMPublisher Scheduled Items setup page](https://pdmpublisher.com/help/images/pdmpublisher/screenshots/task-setup-scheduled-items.png)
 Verwenden Sie geplante Elemente, wenn diese Aufgabe immer eine gespeicherte Liste von Dateien verarbeiten soll. Geplante Elemente überschreiben andere ausgewählte Dateien.
+
+### Assistant
+
+Prüfen Sie die Aufgabe vor dem Speichern mit [Assistant](pdmpublisher-assistant.md). Öffnen Sie ein Ergebnis für weitere Hinweise oder korrigieren Sie mit Fix die Einstellungen für PDF und Abwicklung.
 
 <a id="integrations"></a>
 ### Integrationen

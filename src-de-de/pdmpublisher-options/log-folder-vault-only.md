@@ -25,3 +25,5 @@ Erstellen Sie diesen Ordner manuell, bevor Sie die Aufgabe verwenden.
 > Der Ordner muss sich im Tresor befinden und darf nicht mit einem nachlaufenden Backslash enden.
 >
 > Der Benutzer, der die Aufgabe ausführt, oder das Aufgabenhostkonto, das zum Ausführen der Aufgabe verwendet wird, müssen über die Berechtigung zum Hinzufügen von Protokolldateien zu diesem Ordner verfügen.
+
+Bei aktivierter Option File Activity Logs prüft [Assistant](../pdmpublisher-assistant.md), ob das Ausführungskonto Dateien im Protokollordner des Tresors hinzufügen darf. Prüfen Sie bei lokalen Ordnern und Netzwerkpfaden die Windowsrechte auf dem Aufgabenrechner.

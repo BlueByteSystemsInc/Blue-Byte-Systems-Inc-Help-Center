@@ -25,3 +25,5 @@ Crie esta pasta manualmente antes de usar a tarefa.
 > A pasta deve estar dentro do cofre e não deve terminar com um retrocesso.
 >
 > O usuário executando a tarefa, ou a conta host da tarefa usada para executar a tarefa, deve ter permissão para adicionar arquivos de log a esta pasta.
+
+Com File Activity Logs ativado, o [Assistant](../pdmpublisher-assistant.md) verifica se a conta de execução pode adicionar arquivos à pasta de registros do cofre. Para pastas locais ou de rede, confira as permissões do Windows no computador de execução.

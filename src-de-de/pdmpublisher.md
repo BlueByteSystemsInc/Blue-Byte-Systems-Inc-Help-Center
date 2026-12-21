@@ -35,8 +35,9 @@ Klicken Sie nach dem Hinzufügen zum Tresor mit der rechten Maustaste auf PDMPub
 
 1. Öffnen Sie den Tresor in der PDM Verwaltung. Klicken Sie mit der rechten Maustaste auf Aufgaben und wählen Sie Neue Aufgabe.
 2. Benennen Sie die Aufgabe, wählen Sie PDMPublisher und die ausführenden Computer aus.
-3. Wählen Sie unter Publish die Eingabedateien, Ausgabeformate, den Ordner und den Dateinamen. Prüfen Sie bei Baugruppen die Zeichnungsvorlage.
-4. Speichern Sie die Aufgabe und testen Sie eine Beispieldatei. Prüfen Sie das Ergebnis vor der Zeitplanung.
+3. Wählen Sie unter Publish die Eingabedateien, Ausgabeformate, den Ordner und den Dateinamen. Prüfen Sie bei Baugruppen das Stücklistenlayout.
+4. Prüfen Sie die Aufgabe vor dem Speichern mit [Assistant](pdmpublisher-assistant.md).
+5. Speichern Sie die Aufgabe und testen Sie eine Beispieldatei. Prüfen Sie das Ergebnis vor der Zeitplanung.
 
 [Weitere Formate](propertiespagepdmpublisher.md) · [Einstellungen für die Veröffentlichung in der PDM Verwaltung](options.md)
 

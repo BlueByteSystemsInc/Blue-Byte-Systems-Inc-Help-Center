@@ -39,3 +39,5 @@ Invalid filename characters are removed, duplicate document names are included o
 Each run starts a fresh log with a new header. Retrying the same task clears the previous text in that log rather than appending another run. Save a copy first if you need to preserve the earlier attempt. The task account needs permission to check out and update an existing vault log as well as add new logs.
 
 Errors include readable PDM messages, HRESULT codes where available, and the source filename and line number when matching debugging symbols are available. Full stack traces are not included. Cache-failed references appear as **Omitted**; see [Released-only publishing](../options.md#references-that-cannot-be-cached).
+
+When File Activity Logs is on, [Assistant](../pdmpublisher-assistant.md) checks whether the task account can add files in the vault log folder. For a local or network folder, check Windows access on the task computer.

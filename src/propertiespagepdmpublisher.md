@@ -71,13 +71,15 @@ ms.topic: conceptual
 
 9. On **Publish**, configure the output and file-processing rules. At the bottom, choose [task input file types](options.md#task-input-file-types), or leave the extension selection empty to allow all file types. For controlled releases, review [Use latest released versions only](options.md#use-latest-released-versions-only). Review the PDMPublisher setup pages listed below.
 
-10. On **Integrations**, optionally configure an ERP connector that runs after a successful publish.
+10. Check the task with [Assistant](pdmpublisher-assistant.md) before saving.
 
-11. On **Permissions**, select the users and groups that can start the task.
+11. On **Integrations**, optionally configure an ERP connector that runs after a successful publish.
 
-12. Configure **Success Notification** and **Error Notification** only when the vault's mail system is configured and task notifications are required.
+12. On **Permissions**, select the users and groups that can start the task.
 
-13. Click **OK** to save the task.
+13. Configure **Success Notification** and **Error Notification** only when the vault's mail system is configured and task notifications are required.
+
+14. Click **OK** to save the task.
 
 The task appears in File Explorer under **Tasks** in the right-click menu.
 
@@ -99,6 +101,7 @@ Use these pages to configure what PDMPublisher exports and how it handles each f
 | [Annotations](annotations.md) | Add notes or watermarks that can include fixed text, PDM variables, and SOLIDWORKS properties. |
 | [Conditions](conditions.md) | Decide which referenced files should be included when processing assemblies. |
 | [Scheduled Items](scheduleditems.md) | Define files that should be processed when the task runs without selected files. |
+| [Assistant](pdmpublisher-assistant.md) | Review the current Publish settings and file permissions before running a task. |
 | [Integrations](task-integrations.md) | Optionally push published item data and mapped PDM variables to an ERP connector after a successful publish. |
 
 ### Publish
@@ -128,6 +131,10 @@ Use conditions to control which referenced files are processed when publishing a
 ![PDMPublisher Scheduled Items setup page](/images/pdmpublisher/screenshots/task-setup-scheduled-items.png)
 
 Use Scheduled Items to provide a saved file list for runs where PDM supplies no files.
+
+### Assistant
+
+Check the task with [Assistant](pdmpublisher-assistant.md) before saving. Select a result for an explanation or use Fix to correct PDF and flat pattern settings.
 
 ### Integrations
 

@@ -35,8 +35,9 @@ After adding PDMPublisher to the vault, right click PDMPublisher in PDM Administ
 
 1. Open your vault in PDM Administration. Right click Tasks and choose New Task.
 2. Name the task, choose PDMPublisher and select the computers allowed to run it.
-3. On Publish, choose the input types, output formats, folder and filename. For assemblies, check the drawing template.
-4. Save the task and run it on a sample file. Check the output before scheduling it.
+3. On Publish, choose the input types, output formats, folder and filename. For assemblies, check the BOM layout.
+4. Check the task with [Assistant](pdmpublisher-assistant.md) before saving.
+5. Save the task and run it on a sample file. Check the output before scheduling it.
 
 [More formats](propertiespagepdmpublisher.md) · [Publish settings in PDM Administration](options.md)
 

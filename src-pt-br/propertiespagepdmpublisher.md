@@ -71,7 +71,9 @@ A programação é a própria estrutura de agendamento da SOLIDWORKS PDM. Ele co
 
 9. Reveja as páginas de configuração PDMPublisher listadas abaixo.
 
-10. Clique em **OK** para salvar a tarefa.
+10. Confira a tarefa com o [Assistant](pdmpublisher-assistant.md) antes de salvar.
+
+11. Clique em **OK** para salvar a tarefa.
 
 A tarefa aparece no File Explorer sob **Tasks** no menu com o botão direito do mouse.
 
@@ -92,6 +94,7 @@ Use estas páginas para configurar o que o PDMPublisher exporta e como ele lida 
 | [Anotações](annotations.md) | Adicione notas ou marcas de água que podem incluir texto fixo, variáveis PDM e propriedades SOLIDWORKS. |
 | [Condições](conditions.md) | Decida quais arquivos referenciados devem ser incluídos no processamento de conjuntos. |
 | [Itens agendados](scheduleditems.md) | Defina arquivos que devem ser processados quando a tarefa for executada sem arquivos selecionados. |
+| [Assistant](pdmpublisher-assistant.md) | Confira as configurações e as permissões antes de publicar. |
 | [Integrações](task-integrations.md) | Envie opcionalmente itens publicados e variáveis PDM mapeadas para um conector ERP. |
 
 <a id="options"></a>
@@ -118,6 +121,10 @@ Use condições para controlar quais arquivos referenciados são processados ao 
 ![PDMPublisher Scheduled Items setup page](https://pdmpublisher.com/help/images/pdmpublisher/screenshots/task-setup-scheduled-items.png)
 
 Usar itens agendados quando esta tarefa deve processar sempre uma lista salva de arquivos. Itens agendados sobrepõem outros arquivos selecionados.
+
+### Assistant
+
+Confira a tarefa com o [Assistant](pdmpublisher-assistant.md) antes de salvar. Selecione um resultado para ver a explicação ou use Fix para corrigir as opções de PDF e planificação.
 
 <a id="integrations"></a>
 ### Integrações

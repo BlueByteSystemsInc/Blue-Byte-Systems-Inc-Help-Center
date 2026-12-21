@@ -35,8 +35,9 @@ Depois de adicionar o PDMPublisher ao cofre, clique com o botão direito em PDMP
 
 1. Abra o cofre na Administração do PDM. Clique com o botão direito em Tarefas e escolha Nova tarefa.
 2. Nomeie a tarefa, escolha PDMPublisher e selecione os computadores autorizados a executar a tarefa.
-3. Em Publish, escolha os tipos de entrada, formatos de saída, pasta e nome do arquivo. Para montagens, confira o modelo de desenho.
-4. Salve a tarefa e faça um teste com um arquivo de exemplo. Confira o resultado antes de agendar a publicação.
+3. Em Publish, escolha os tipos de entrada, formatos de saída, pasta e nome do arquivo. Para montagens, confira o layout da lista de materiais.
+4. Confira a tarefa com o [Assistant](pdmpublisher-assistant.md) antes de salvar.
+5. Salve a tarefa e faça um teste com um arquivo de exemplo. Confira o resultado antes de agendar a publicação.
 
 [Outros formatos](propertiespagepdmpublisher.md) · [Configurações de publicação na Administração do PDM](options.md)
 

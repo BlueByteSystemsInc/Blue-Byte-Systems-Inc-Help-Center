@@ -9,6 +9,11 @@ ms.topic: reference
 
 For the other product, see [SOLIDWORKS add-in release notes](pdmpublishersolidworks-release-notes.md).
 
+## 2026.11.56 (Preview)
+
+* Use [Assistant](pdmpublisher-assistant.md) to check settings and file access before publishing.
+* Select a result for an explanation or use Fix to correct PDF and flat pattern settings.
+
 ## 2026.11.55
 
 * [Use placeholders such as Vault root folder in the sheet metal mapping file path](pdmpublisher-options/sheet-metal-custom-mapping-file.md).

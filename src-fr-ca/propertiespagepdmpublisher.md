@@ -71,13 +71,15 @@ Scheduling est le propre cadre de programmation de SOLIDWORKS PDM. Il contrôle 
 
 9. À la page **Publish**, configurez la sortie et les règles de traitement des fichiers. Consultez ensuite les pages de configuration ci-dessous.
 
-10. À la page **Integrations**, configurez facultativement un connecteur ERP exécuté après une publication réussie.
+10. Vérifiez la tâche avec [Assistant](pdmpublisher-assistant.md) avant de l’enregistrer.
 
-11. À la page **Permissions**, sélectionnez les utilisateurs et les groupes qui peuvent démarrer la tâche.
+11. À la page **Integrations**, configurez facultativement un connecteur ERP exécuté après une publication réussie.
 
-12. Configurez **Success Notification** et **Error Notification** seulement si la messagerie du coffre est configurée et que ces avis sont nécessaires.
+12. À la page **Permissions**, sélectionnez les utilisateurs et les groupes qui peuvent démarrer la tâche.
 
-13. Cliquez sur **OK** pour enregistrer la tâche.
+13. Configurez **Success Notification** et **Error Notification** seulement si la messagerie du coffre est configurée et que ces avis sont nécessaires.
+
+14. Cliquez sur **OK** pour enregistrer la tâche.
 
 La tâche apparaît dans l'Explorateur de fichiers sous **Tasks** dans le menu à clic droit.
 
@@ -98,6 +100,7 @@ Utilisez ces pages pour configurer ce que PDMPublisher exporte et comment il gè
 | [Annotations](annotations.md) | Ajoutez des notes ou des filigranes qui peuvent inclure des variables de texte fixe, PDM et des propriétés SOLIDWORKS. |
 | [Conditions](conditions.md) | Décider quels fichiers référencés doivent être inclus lors du traitement des assemblages. |
 | [Articles programmés](scheduleditems.md) | Définir les fichiers qui doivent être traités lorsque la tâche s'exécute sans les fichiers sélectionnés. |
+| [Assistant](pdmpublisher-assistant.md) | Vérifiez les paramètres de publication et les droits d’accès avant de lancer la tâche. |
 | [Intégrations](task-integrations.md) | Envoyer facultativement les articles publiés et les variables PDM mappées vers un connecteur ERP. |
 
 <a id="options"></a>
@@ -127,6 +130,10 @@ Utilisez des conditions pour contrôler quels fichiers référencés sont trait�
 
 ![Page de configuration des éléments programmés PDMPublisher](https://pdmpublisher.com/help/images/pdmpublisher/screenshots/task-setup-scheduled-items.png)
 Utilisez des éléments programmés lorsque cette tâche doit toujours traiter une liste de fichiers enregistrés. Les articles programmés remplacent les autres fichiers sélectionnés.
+
+### Assistant
+
+Vérifiez la tâche avec [Assistant](pdmpublisher-assistant.md) avant de l’enregistrer. Sélectionnez un résultat pour obtenir une explication ou utilisez Fix pour corriger les paramètres PDF et de mise à plat.
 
 <a id="integrations"></a>
 ### Intégrations
