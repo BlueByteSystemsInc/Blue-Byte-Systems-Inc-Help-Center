@@ -1,7 +1,7 @@
 ---
 title: Licensing | PDMPublisher
 description: Open SOLIDWORKS PDM Administration, sign in to your vault and activate PDMPublisher, or manage your SOLIDWORKS license.
-ms.date: 12/20/2026
+ms.date: 12/21/2026
 ms.topic: conceptual
 ---
 
@@ -52,24 +52,12 @@ If you still need help, [create a support ticket](https://support.bluebyte.biz/)
 
 ## PDMPublisher for SOLIDWORKS
 
-Open PDMPublisher > License Key, or open PDMPublisher > Settings > License Key.
-
-![PDMPublisher for SOLIDWORKS License Key page](/images/pdmpublisher/solidworks/license-community-20260908.png)
-
-| Control | What it does |
-| --* | --* |
-| Company name | Identifies the company associated with the license. |
-| License key | Accepts the key supplied with the order or trial. |
-| Eye button | Temporarily shows or hides the entered license key. |
-| Activate | Activates the entered license on this computer. |
-| Deactivate | Releases an active license from this computer. It is unavailable until a license is active. |
-| Buy license(s) | Opens the PDMPublisher purchase page. |
-| Request New Trial | Opens the trial license request page. |
+PDMPublisher for SOLIDWORKS and the PDM Task use separate license keys. [Choose the right license key](pdmpublishersolidworks_license.md)
 
 ### Activate a SOLIDWORKS License
 
-1. Enter the Company name exactly as supplied with the license.
-2. Paste the License key.
+1. Open PDMPublisher > License Key, or open PDMPublisher > Settings > License Key.
+2. Paste the key from your PDMPublisher for SOLIDWORKS order email into License key.
 3. Select Activate.
 4. Confirm that the status area reports an active license.
 
@@ -85,4 +73,4 @@ Community Edition has the following limits.
 * Up to five references per run.
 * Premium settings, including export locations by file format, are unavailable.
 
-Use Request New Trial to evaluate the premium features, or see [Get a trial](pdmpublishertrial.md).
+[Community / Premium](pdmpublishersolidworks_comparison.md)

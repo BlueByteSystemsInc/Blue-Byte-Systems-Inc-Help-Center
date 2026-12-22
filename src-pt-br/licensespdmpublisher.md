@@ -1,7 +1,7 @@
 ---
 title: "Licensing | PDMPublisher"
 description: "Ativar, desativar ou solicitar uma licença PDMPublisher para SOLIDWORKS ou PDM Professional."
-ms.date: 10/11/2026
+ms.date: 12/21/2026
 ms.topic: conceptual
 ---
 
@@ -10,24 +10,13 @@ ms.topic: conceptual
 <a id="pdmpublisher-for-solidworks"></a>
 ## PDMPublisher para SOLIDWORKS
 
-Abra **PDMPublisher > License Key**, ou abra **PDMPublisher > Settings > License Key**.
-
-![PDMPublisher para a página chave da licença SOLIDWORKS](https://pdmpublisher.com/help/images/pdmpublisher/solidworks/license-community-20260908.png)
-| Controlo | O que ele faz |
-| --- | --- |
-| **Company name** | Identifica a empresa associada à licença. |
-| **License key** | Aceita a chave fornecida com o pedido ou julgamento. |
-| Botão do olho | Mostra ou oculta temporariamente a chave de licença inserida. |
-| **Activate** | Activa a licença inserida neste computador. |
-| **Deactivate** | Libera uma licença ativa deste computador. Não está disponível até que uma licença esteja ativa. |
-| **Buy license(s)** | Abre a página de compra PDMPublisher. |
-| **Request New Trial** | Abre a página de pedido de licença de julgamento. |
+O PDMPublisher para SOLIDWORKS e a tarefa PDM usam chaves de licença diferentes. [Escolher a chave de licença correta](pdmpublishersolidworks_license.md)
 
 <a id="activate-a-solidworks-license"></a>
 ### Activar uma Licença SOLIDWORKS
 
-1. Digite o **Company name** exatamente como fornecido com a licença.
-2. Colar o **License key**.
+1. Abra PDMPublisher > License Key, ou abra PDMPublisher > Settings > License Key.
+2. No campo License key, cole a chave que você recebeu na confirmação do pedido do PDMPublisher para SOLIDWORKS.
 3. Selecione **Activate**.
 4. Confirme que a área de status relata uma licença ativa.
 
@@ -44,7 +33,7 @@ Sem uma licença paga ou de teste ativada, a página identifica os limites da ed
 - Até cinco referências por execução.
 - Configurações Premium, incluindo locais de exportação por formato de arquivo, não estão disponíveis.
 
-Use **Request New Trial** para avaliar os recursos premium, ou veja [Obter um teste de 7 dias](pdmpublishertrial.md).
+[Community / Premium](pdmpublishersolidworks_comparison.md)
 
 <a id="pdmpublisher-for-pdm-professional"></a>
 ## PDMPublisher para PDM Professional

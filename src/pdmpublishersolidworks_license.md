@@ -1,21 +1,19 @@
 ---
 title: License Management | PDMPublisher for SOLIDWORKS
-description: Activate, deactivate, purchase, or request a trial for PDMPublisher for SOLIDWORKS.
-ms.date: 09/28/2026
+description: Activate PDMPublisher for SOLIDWORKS or find where to use a PDM Task key.
+ms.date: 12/21/2026
 ms.topic: how-to
 ---
 
 # License Management
 
-This page applies only to **PDMPublisher for SOLIDWORKS**. PDM Task license administration belongs to the separate [PDMPublisher for PDM Professional documentation](licensespdmpublisher.md#pdmpublisher-for-pdm-professional).
+PDMPublisher for SOLIDWORKS and the PDM Task use separate license keys.
 
 Open **PDMPublisher > License Key**, or open **PDMPublisher > Settings > License Key**.
 
-![License Key page for PDMPublisher for SOLIDWORKS](/images/pdmpublisher/solidworks/ui-preview/Settings/Settings_License_Key_Default_Light_100.png)
-
 | Control | What it does |
 | --- | --- |
-| **Company name** | Identifies the company associated with the license. Enter it exactly as supplied. |
+| Licensed to | Shows the company after activation. |
 | **License key** | Accepts the key supplied with the order. |
 | Eye button | Temporarily shows or hides the entered key. |
 | **Activate** | Activates the key on this computer. |
@@ -24,10 +22,16 @@ Open **PDMPublisher > License Key**, or open **PDMPublisher > Settings > License
 
 ## Activate a license
 
-1. Enter the supplied **Company name** and **License key**.
+1. Paste the key from your PDMPublisher for SOLIDWORKS order email into License key.
 2. Select **Activate**.
 3. Confirm that the status area reports an active license.
 
 Deactivate the license before replacing the computer or making a system change that can change its machine identity.
 
 Without a paid license, PDMPublisher for SOLIDWORKS runs as the Community Edition. See [Community vs Premium](pdmpublishersolidworks_comparison.md) for the complete feature and limit comparison. The 7-day trial advertised elsewhere in this help site is for the separate **PDM Professional Task version**, not the SOLIDWORKS add-in.
+
+## What if the key is for another product?
+
+If the message identifies a PDM Task key, open SOLIDWORKS PDM Administration and sign in to your vault. Expand Add-ins, right click PDMPublisher and select Manage license. [Activate a PDM Task license](licensespdmpublisher.md#pdmpublisher-for-pdm-professional)
+
+If you meant to activate SOLIDWORKS, replace the key with the one from your PDMPublisher for SOLIDWORKS order email and select Activate again.

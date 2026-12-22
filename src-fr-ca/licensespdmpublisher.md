@@ -1,7 +1,7 @@
 ---
 title: "Licences PDMPublisher"
 description: "Activer, désactiver ou demander une licence PDMPublisher pour SOLIDWORKS ou PDM Professional."
-ms.date: 10/11/2026
+ms.date: 12/21/2026
 ms.topic: conceptual
 ---
 
@@ -10,24 +10,13 @@ ms.topic: conceptual
 <a id="pdmpublisher-for-solidworks"></a>
 ## PDMPublisher pour SOLIDWORKS
 
-Ouvrez **PDMPublisher > License Key**, ou ouvrez **PDMPublisher > Settings > License Key**.
-
-![PDMPublisher pour la page clé de la licence SOLIDWORKS](https://pdmpublisher.com/help/images/pdmpublisher/solidworks/license-community-20260908.png)
-| Contrôle | Ce qu'il fait |
-| --- | --- |
-| **Company name** | Indique la société associée à la licence. |
-| **License key** | Accepte la clé fournie avec la commande ou l'essai. |
-| Bouton oculaire | Affiche ou masque temporairement la clé de licence saisie. |
-| **Activate** | Active la licence saisie sur cet ordinateur. |
-| **Deactivate** | Lance une licence active depuis cet ordinateur. Il est indisponible jusqu'à ce qu'une licence soit active. |
-| **Buy license(s)** | Ouvre la page d'achat PDMPublisher. |
-| **Request New Trial** | Ouvre la page de demande de licence d'essai. |
+PDMPublisher pour SOLIDWORKS et la tâche PDM utilisent des clés de licence distinctes. [Choisir la bonne clé de licence](pdmpublishersolidworks_license.md)
 
 <a id="activate-a-solidworks-license"></a>
 ### Activer une licence SOLIDWORKS
 
-1. Entrez le **Company name** exactement comme fourni avec la licence.
-2. Collez le **License key**.
+1. Ouvrez PDMPublisher > License Key, ou ouvrez PDMPublisher > Settings > License Key.
+2. Collez la clé du courriel de commande de PDMPublisher pour SOLIDWORKS dans le champ License key.
 3. Sélectionnez **Activate**.
 4. Confirmez que la zone d'état signale une licence active.
 
@@ -44,7 +33,7 @@ Sans licence de paiement ou d'essai activée, la page identifie les limites de l
 - Jusqu'à cinq références par course.
 - Les paramètres Premium, y compris les emplacements d'exportation par format de fichier, ne sont pas disponibles.
 
-Utilisez **Request New Trial** pour évaluer les fonctionnalités premium, ou consultez [Obtenez un essai de 7 jours] (pdmpublishertrial.md).
+[Community / Premium](pdmpublishersolidworks_comparison.md)
 
 <a id="pdmpublisher-for-pdm-professional"></a>
 ## PDMPublisher pour PDM Professional

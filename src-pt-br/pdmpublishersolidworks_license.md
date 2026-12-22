@@ -1,21 +1,19 @@
 ---
 title: "Gestão de Licenças PDMPublisher para SOLIDWORKS"
-description: "Ativar, desativar, comprar ou solicitar um teste para PDMPublisher para SOLIDWORKS."
-ms.date: 09/28/2026
+description: Ative o PDMPublisher para SOLIDWORKS ou veja onde usar a chave da tarefa PDM.
+ms.date: 12/21/2026
 ms.topic: how-to
 ---
 
 # Gestão de Licenças
 
-Esta página aplica-se apenas a **PDMPublisher for SOLIDWORKS**. A administração da licença PDM Task pertence à [PDMPublisher separada para documentação PDM Professional](licensespdmpublisher.md#pdmpublisher-for-pdm-professional).
+O PDMPublisher para SOLIDWORKS e a tarefa PDM usam chaves de licença diferentes.
 
 Abra **PDMPublisher > License Key**, ou abra **PDMPublisher > Settings > License Key**.
 
-![License Key page for PDMPublisher for SOLIDWORKS](https://pdmpublisher.com/help/images/pdmpublisher/solidworks/ui-preview/Settings/Settings_License_Key_Default_Light_100.png)
-
 | Controlo | O que ele faz |
 | --- | --- |
-| **Company name** | Identifica a empresa associada à licença. Digite exatamente como fornecido. |
+| Licensed to | Mostra o nome da empresa após a ativação. |
 | **License key** | Aceita a chave fornecida com o pedido. |
 | Botão do olho | Mostra ou esconde temporariamente a chave inserida. |
 | **Activate** | Activa a chave neste computador. |
@@ -25,10 +23,16 @@ Abra **PDMPublisher > License Key**, ou abra **PDMPublisher > Settings > License
 <a id="activate-a-license"></a>
 ## Activar uma licença
 
-1. Introduza o **Company name** e o **License key** fornecidos.
+1. No campo License key, cole a chave que você recebeu na confirmação do pedido do PDMPublisher para SOLIDWORKS.
 2. Selecione **Activate**.
 3. Confirme que a área de status relata uma licença ativa.
 
 Desativar a licença antes de substituir o computador ou fazer uma mudança de sistema que pode mudar sua identidade de máquina.
 
 Sem uma licença paga, o PDMPublisher para SOLIDWORKS funciona como Community Edition. Consulte [Community ou Premium](pdmpublishersolidworks_comparison.md) para ver a comparação completa de recursos e limites. A avaliação de 7 dias anunciada em outra parte deste site de ajuda é destinada ao **PDM Professional Task** separado, não ao suplemento SOLIDWORKS.
+
+## E se a chave for de outro produto?
+
+Se a mensagem indicar que a chave é da tarefa PDM, abra a Administração do SOLIDWORKS PDM e entre no cofre. Expanda Add-ins, clique com o botão direito em PDMPublisher e selecione Manage license. [Ativar a licença da tarefa PDM](licensespdmpublisher.md#pdmpublisher-for-pdm-professional)
+
+Para ativar o suplemento do SOLIDWORKS, substitua a chave pela que você recebeu na confirmação do pedido do PDMPublisher para SOLIDWORKS e selecione Activate novamente.

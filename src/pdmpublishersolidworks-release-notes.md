@@ -1,13 +1,19 @@
 ---
 title: SOLIDWORKS Add-in Release Notes | PDMPublisher
 description: Release history for the PDMPublisher SOLIDWORKS Add-in.
-ms.date: 11/22/2026
+ms.date: 12/21/2026
 ms.topic: reference
 ---
 
 # SOLIDWORKS Add-in Release Notes
 
 For the other product, see [PDM task release notes](pdmpublisher-task-release-notes.md).
+
+## 2026.10.78
+
+* The License Key page now tells you where to activate a PDM Task key if you enter it in SOLIDWORKS.
+
+[Choose the right license key](pdmpublishersolidworks_license.md)
 
 ## 2026.10.77
 

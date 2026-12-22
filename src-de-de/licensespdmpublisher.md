@@ -1,7 +1,7 @@
 ---
 title: "Lizenzierung | PDMPublisher"
 description: "Aktivieren, Deaktivieren oder Anfordern einer PDMPublisher-Lizenz für SOLIDWORKS oder PDM Professional."
-ms.date: 10/11/2026
+ms.date: 12/21/2026
 ms.topic: conceptual
 ---
 
@@ -10,24 +10,13 @@ ms.topic: conceptual
 <a id="pdmpublisher-for-solidworks"></a>
 ## PDMPublisher für SOLIDWORKS
 
-Öffnen Sie **PDMPublisher > License Key** oder öffnen Sie **PDMPublisher > Settings > License Key**.
-
-![PDMPublisher für SOLIDWORKS Lizenzschlüsselseite](https://pdmpublisher.com/help/images/pdmpublisher/solidworks/license-community-20260908.png)
-| Kontrolle | Was es tut |
-| --- | --- |
-| **Company name** | Identifiziert das Unternehmen, das mit der Lizenz verbunden ist. |
-| **License key** | Akzeptiert den Schlüssel, der mit der Bestellung oder dem Test geliefert wird. |
-| Augenknopf | Zeigt oder verbirgt vorübergehend den eingegebenen Lizenzschlüssel. |
-| **Activate** | Aktiviert die eingegebene Lizenz auf diesem Computer. |
-| **Deactivate** | Gibt eine aktive Lizenz von diesem Computer frei. Es ist nicht verfügbar, bis eine Lizenz aktiv ist. |
-| **Buy license(s)** | Öffnet die PDMPublisher Kaufseite. |
-| **Request New Trial** | Öffnet die Trial-Lizenz Request Page. |
+PDMPublisher für SOLIDWORKS und die PDM Aufgabe verwenden unterschiedliche Lizenzschlüssel. [Den richtigen Lizenzschlüssel auswählen](pdmpublishersolidworks_license.md)
 
 <a id="activate-a-solidworks-license"></a>
 ### Aktivieren Sie eine SOLIDWORKS Lizenz
 
-1. Geben Sie den **Company name** genau so ein, wie er mit der Lizenz geliefert wird.
-2. Fügen Sie das **License key** ein.
+1. Öffnen Sie PDMPublisher > License Key oder öffnen Sie PDMPublisher > Settings > License Key.
+2. Kopieren Sie den Schlüssel aus der Bestellbestätigung für PDMPublisher für SOLIDWORKS in das Feld License key.
 3. Wählen Sie **Activate**.
 4. Bestätigen Sie, dass der Statusbereich eine aktive Lizenz meldet.
 
@@ -44,7 +33,7 @@ Ohne eine aktivierte kostenpflichtige oder Testlizenz identifiziert die Seite di
 - Bis zu fünf Referenzen pro Lauf.
 - Premium-Einstellungen, einschließlich Exportstandorte nach Dateiformat, sind nicht verfügbar.
 
-Verwenden Sie **Request New Trial**, um die Premium-Funktionen zu bewerten, oder lesen Sie [Erhalten Sie eine 7-Tage-Testversion](pdmpublishertrial.md).
+[Community / Premium](pdmpublishersolidworks_comparison.md)
 
 <a id="pdmpublisher-for-pdm-professional"></a>
 ## PDMPublisher für PDM Professional
